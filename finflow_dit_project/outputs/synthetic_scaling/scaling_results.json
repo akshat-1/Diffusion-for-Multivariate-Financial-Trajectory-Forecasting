@@ -1,0 +1,319 @@
+{
+  "oracle": {
+    "energy_score": 0.7356,
+    "crps": 0.5705,
+    "pit_cov90": 0.893,
+    "spread_skill_ratio": 0.9882,
+    "cum1d_var05_breach": 0.0542,
+    "cum20d_var05_breach": 0.0547,
+    "pit_tail_lo05": 0.0534,
+    "pit_tail_hi95": 0.0536
+  },
+  "ewma": {
+    "energy_score": 0.7384,
+    "crps": 0.575,
+    "pit_cov90": 0.887,
+    "spread_skill_ratio": 0.9258,
+    "cum1d_var05_breach": 0.0578,
+    "cum20d_var05_breach": 0.0556,
+    "pit_tail_lo05": 0.0548,
+    "pit_tail_hi95": 0.0582
+  },
+  "days_2000": {
+    "train_windows": 1669,
+    "independent_futures": 83.5,
+    "steps": 6000,
+    "epochs": 115.04,
+    "train_wall_sec": 1208.0,
+    "history": [
+      {
+        "step": 500,
+        "cfm_loss": 1.5654578919410707
+      },
+      {
+        "step": 1000,
+        "cfm_loss": 1.3928215742111205
+      },
+      {
+        "step": 1500,
+        "cfm_loss": 1.3789118421077728
+      },
+      {
+        "step": 2000,
+        "cfm_loss": 1.3769274785518646
+      },
+      {
+        "step": 2500,
+        "cfm_loss": 1.3675835547447204
+      },
+      {
+        "step": 3000,
+        "cfm_loss": 1.363564959526062
+      },
+      {
+        "step": 3500,
+        "cfm_loss": 1.3568945019245147
+      },
+      {
+        "step": 4000,
+        "cfm_loss": 1.3491022834777833
+      },
+      {
+        "step": 4500,
+        "cfm_loss": 1.3420352442264556
+      },
+      {
+        "step": 5000,
+        "cfm_loss": 1.335263078212738
+      },
+      {
+        "step": 5500,
+        "cfm_loss": 1.3320174241065978
+      },
+      {
+        "step": 6000,
+        "cfm_loss": 1.330871144771576
+      }
+    ],
+    "test": {
+      "energy_score": 0.7567,
+      "crps": 0.5886,
+      "pit_cov90": 0.8293,
+      "spread_skill_ratio": 0.7775,
+      "cum1d_var05_breach": 0.0707,
+      "cum20d_var05_breach": 0.1094,
+      "pit_tail_lo05": 0.0776,
+      "pit_tail_hi95": 0.0931
+    },
+    "train_subset": {
+      "energy_score": 0.7386,
+      "crps": 0.5775,
+      "pit_cov90": 0.8388,
+      "spread_skill_ratio": 0.8065,
+      "cum1d_var05_breach": 0.0701,
+      "cum20d_var05_breach": 0.0409,
+      "pit_tail_lo05": 0.0807,
+      "pit_tail_hi95": 0.0805
+    },
+    "spread_skill_by_h_test": [
+      0.817,
+      0.821,
+      0.818,
+      0.826,
+      0.817,
+      0.769,
+      0.762,
+      0.78,
+      0.794,
+      0.797,
+      0.742,
+      0.744,
+      0.766,
+      0.785,
+      0.779,
+      0.728,
+      0.728,
+      0.751,
+      0.774,
+      0.776
+    ]
+  },
+  "days_20000": {
+    "train_windows": 19669,
+    "independent_futures": 983.5,
+    "steps": 6000,
+    "epochs": 9.76,
+    "train_wall_sec": 1219.6,
+    "history": [
+      {
+        "step": 500,
+        "cfm_loss": 1.5660886464118957
+      },
+      {
+        "step": 1000,
+        "cfm_loss": 1.4034520626068114
+      },
+      {
+        "step": 1500,
+        "cfm_loss": 1.3829982998371124
+      },
+      {
+        "step": 2000,
+        "cfm_loss": 1.3753670010566712
+      },
+      {
+        "step": 2500,
+        "cfm_loss": 1.3729900617599486
+      },
+      {
+        "step": 3000,
+        "cfm_loss": 1.3710697503089906
+      },
+      {
+        "step": 3500,
+        "cfm_loss": 1.3666648383140565
+      },
+      {
+        "step": 4000,
+        "cfm_loss": 1.3639701204299928
+      },
+      {
+        "step": 4500,
+        "cfm_loss": 1.3626174023151398
+      },
+      {
+        "step": 5000,
+        "cfm_loss": 1.3581874151229858
+      },
+      {
+        "step": 5500,
+        "cfm_loss": 1.3563373839855195
+      },
+      {
+        "step": 6000,
+        "cfm_loss": 1.353963757276535
+      }
+    ],
+    "test": {
+      "energy_score": 0.7485,
+      "crps": 0.5811,
+      "pit_cov90": 0.8183,
+      "spread_skill_ratio": 0.7461,
+      "cum1d_var05_breach": 0.0796,
+      "cum20d_var05_breach": 0.0989,
+      "pit_tail_lo05": 0.0915,
+      "pit_tail_hi95": 0.0902
+    },
+    "train_subset": {
+      "energy_score": 0.7524,
+      "crps": 0.5844,
+      "pit_cov90": 0.8249,
+      "spread_skill_ratio": 0.7584,
+      "cum1d_var05_breach": 0.0732,
+      "cum20d_var05_breach": 0.0888,
+      "pit_tail_lo05": 0.0869,
+      "pit_tail_hi95": 0.0882
+    },
+    "spread_skill_by_h_test": [
+      0.8,
+      0.804,
+      0.82,
+      0.817,
+      0.792,
+      0.744,
+      0.741,
+      0.764,
+      0.759,
+      0.764,
+      0.708,
+      0.714,
+      0.729,
+      0.739,
+      0.742,
+      0.682,
+      0.676,
+      0.7,
+      0.716,
+      0.733
+    ]
+  },
+  "days_200000": {
+    "train_windows": 199669,
+    "independent_futures": 9983.5,
+    "steps": 6000,
+    "epochs": 0.96,
+    "train_wall_sec": 1216.1,
+    "history": [
+      {
+        "step": 500,
+        "cfm_loss": 1.6632522993087768
+      },
+      {
+        "step": 1000,
+        "cfm_loss": 1.4590469150543213
+      },
+      {
+        "step": 1500,
+        "cfm_loss": 1.455572995901108
+      },
+      {
+        "step": 2000,
+        "cfm_loss": 1.4384685878753662
+      },
+      {
+        "step": 2500,
+        "cfm_loss": 1.428255045890808
+      },
+      {
+        "step": 3000,
+        "cfm_loss": 1.4267729744911193
+      },
+      {
+        "step": 3500,
+        "cfm_loss": 1.431334881067276
+      },
+      {
+        "step": 4000,
+        "cfm_loss": 1.4250898849964142
+      },
+      {
+        "step": 4500,
+        "cfm_loss": 1.430038081407547
+      },
+      {
+        "step": 5000,
+        "cfm_loss": 1.4214097197055817
+      },
+      {
+        "step": 5500,
+        "cfm_loss": 1.41986731672287
+      },
+      {
+        "step": 6000,
+        "cfm_loss": 1.4080055241584777
+      }
+    ],
+    "test": {
+      "energy_score": 0.7478,
+      "crps": 0.581,
+      "pit_cov90": 0.8181,
+      "spread_skill_ratio": 0.7394,
+      "cum1d_var05_breach": 0.0785,
+      "cum20d_var05_breach": 0.095,
+      "pit_tail_lo05": 0.0906,
+      "pit_tail_hi95": 0.0913
+    },
+    "train_subset": {
+      "energy_score": 0.7812,
+      "crps": 0.6064,
+      "pit_cov90": 0.8018,
+      "spread_skill_ratio": 0.7137,
+      "cum1d_var05_breach": 0.0813,
+      "cum20d_var05_breach": 0.0949,
+      "pit_tail_lo05": 0.0987,
+      "pit_tail_hi95": 0.0995
+    },
+    "spread_skill_by_h_test": [
+      0.805,
+      0.813,
+      0.819,
+      0.81,
+      0.792,
+      0.745,
+      0.733,
+      0.758,
+      0.756,
+      0.76,
+      0.692,
+      0.701,
+      0.721,
+      0.729,
+      0.724,
+      0.672,
+      0.669,
+      0.696,
+      0.693,
+      0.721
+    ]
+  }
+}

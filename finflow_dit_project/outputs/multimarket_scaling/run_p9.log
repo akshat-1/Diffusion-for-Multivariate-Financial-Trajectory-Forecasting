@@ -1,0 +1,319 @@
+[data] downloading australia_large from 2014-01-01
+Downloaded CBA.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded WBC.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded NAB.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded ANZ.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded MQG.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded QBE.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded SUN.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded IAG.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded ASX.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded TLS.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded XRO.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded WTC.AX          | rows=2698 | 2016-04-11 -> 2026-12-02
+Downloaded CPU.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded REA.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded CAR.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded WDS.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded STO.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded ORG.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded AGL.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded APA.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded WES.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded WOW.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded COL.AX          | rows=2034 | 2018-11-21 -> 2026-12-02
+Downloaded TWE.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded JBH.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded HVN.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded ALL.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded DMP.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded CSL.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded RMD.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded COH.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded SHL.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded RHC.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded BHP.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded RIO.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded FMG.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded NST.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded S32.AX          | rows=2927 | 2015-05-18 -> 2026-12-02
+Downloaded MIN.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded PLS.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded JHX.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded AMC.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded BSL.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded EVN.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded IGO.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded TCL.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded BXB.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded QAN.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded SGP.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded GMG.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded SCG.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded AZJ.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+Downloaded DXS.AX          | rows=3273 | 2014-01-02 -> 2026-12-02
+
+Saved data/cross_market_long/australia_large.csv.download.csv: 171,309 rows, 53 tickers, 3273 trading days.
+[data] downloading canada_large from 2014-01-01
+Downloaded RY.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded TD.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded BNS.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded BMO.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CM.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded MFC.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded SLF.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded BN.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded POW.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded IFC.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded NA.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded GWO.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded SHOP.TO         | rows=2895 | 2015-05-21 -> 2026-12-01
+Downloaded CSU.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded OTEX.TO         | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded BCE.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded T.TO            | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded RCI-B.TO        | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded GIB-A.TO        | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded ENB.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CNQ.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded SU.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded TRP.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CVE.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded IMO.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded FTS.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded EMA.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded PPL.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded TOU.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded MG.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded ATD.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded L.TO            | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded DOL.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded MRU.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded QSR.TO          | rows=3003 | 2014-12-11 -> 2026-12-01
+Downloaded GIL.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CTC-A.TO        | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded WN.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded NTR.TO          | rows=2239 | 2018-01-02 -> 2026-12-01
+Downloaded ABX.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded AEM.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded FNV.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded WPM.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded TECK-B.TO       | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded FM.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CCO.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CNR.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CP.TO           | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded WCN.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded TRI.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded CAE.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded WSP.TO          | rows=3239 | 2014-01-07 -> 2026-12-01
+Downloaded STN.TO          | rows=3242 | 2014-01-02 -> 2026-12-01
+Downloaded TFII.TO         | rows=3242 | 2014-01-02 -> 2026-12-01
+
+Saved data/cross_market_long/canada_large.csv.download.csv: 173,476 rows, 54 tickers, 3242 trading days.
+[data] downloading hk_large from 2014-01-01
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 0011.HK"}}}
+$0011.HK: possibly delisted; no timezone found
+
+1 Failed download:
+['0011.HK']: possibly delisted; no timezone found
+Downloaded 0005.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1299.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0939.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1398.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 3988.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2318.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0388.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2628.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 3968.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0700.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 9988.HK         | rows=1727 | 2019-11-26 -> 2026-12-02
+Downloaded 3690.HK         | rows=2017 | 2018-09-20 -> 2026-12-02
+Downloaded 0941.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0762.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0992.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0981.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1810.HK         | rows=2070 | 2018-07-09 -> 2026-12-02
+Downloaded 9618.HK         | rows=1589 | 2020-06-18 -> 2026-12-02
+Downloaded 0728.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0883.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0857.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0386.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0002.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0003.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0006.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1088.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1211.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2238.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0175.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2015.HK         | rows=1305 | 2021-08-12 -> 2026-12-02
+Downloaded 2020.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2319.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0291.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0027.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1928.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0288.HK         | rows=3038 | 2014-08-05 -> 2026-12-02
+Downloaded 1044.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2269.HK         | rows=2335 | 2017-06-13 -> 2026-12-02
+Downloaded 1093.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1177.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 2899.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0914.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 3993.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0001.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0016.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1113.HK         | rows=2835 | 2015-06-03 -> 2026-12-02
+Downloaded 0066.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0267.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0688.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 1109.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+Downloaded 0019.HK         | rows=3183 | 2014-01-02 -> 2026-12-02
+
+Saved data/cross_market_long/hk_large.csv.download.csv: 153,785 rows, 51 tickers, 3183 trading days.
+Skipped tickers: [('0011.HK', 'empty')]
+[data] downloading korea_large from 2014-01-01
+Downloaded 105560.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 055550.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 086790.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 316140.KS       | rows=1908 | 2019-02-21 -> 2026-12-02
+Downloaded 032830.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 000810.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 006800.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 005930.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 000660.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 035420.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 035720.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 017670.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 030200.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 066570.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 009150.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 018260.KS       | rows=3007 | 2014-08-25 -> 2026-12-02
+Downloaded 015760.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 096770.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 010950.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 036460.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 005380.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 000270.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 012330.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 161390.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 051900.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 090430.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 033780.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 097950.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 139480.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 004170.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 271560.KS       | rows=2300 | 2017-07-07 -> 2026-12-02
+Downloaded 008770.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 207940.KS       | rows=2461 | 2016-11-11 -> 2026-12-02
+Downloaded 068270.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 128940.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 000100.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 005490.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 051910.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 006400.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 011170.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 010130.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 004020.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 028260.KS       | rows=2929 | 2014-12-18 -> 2026-12-02
+Downloaded 009540.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 034020.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 000720.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 010140.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 003490.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 012450.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 047810.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+Downloaded 011200.KS       | rows=3166 | 2014-01-02 -> 2026-12-02
+
+Saved data/cross_market_long/korea_large.csv.download.csv: 158,241 rows, 51 tickers, 3166 trading days.
+[data] downloading uk_large from 2014-01-01
+Downloaded HSBA.L          | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded LLOY.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded BARC.L          | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded NWG.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded STAN.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded LSEG.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded PRU.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded AV.L            | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded LGEN.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded III.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded VOD.L           | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded BT-A.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded REL.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded SGE.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded AUTO.L          | rows=2959 | 2015-03-19 -> 2026-12-02
+Downloaded SHEL.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded BP.L            | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded NG.L            | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded SSE.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded CNA.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded SVT.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded ULVR.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded DGE.L           | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded BATS.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded IMB.L           | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded TSCO.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded SBRY.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded ABF.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded NXT.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded CPG.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded RKT.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded BRBY.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded AZN.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded GSK.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded HLN.L           | rows=1108 | 2022-07-18 -> 2026-12-02
+Downloaded SN.L            | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded RIO.L           | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded GLEN.L          | rows=3263 | 2014-01-02 -> 2026-12-02
+Downloaded AAL.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded ANTO.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded MNDI.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded JMAT.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded BA.L            | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded RR.L            | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded EXPN.L          | rows=3265 | 2014-01-02 -> 2026-12-02
+Downloaded ITRK.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded BNZL.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded WEIR.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded SMIN.L          | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded IHG.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+Downloaded IAG.L           | rows=3261 | 2014-01-02 -> 2026-12-02
+Downloaded RTO.L           | rows=3266 | 2014-01-02 -> 2026-12-02
+
+Saved data/cross_market_long/uk_large.csv.download.csv: 167,349 rows, 52 tickers, 3266 trading days.
+[data] australia_large: 50 active stocks | train 2115 | select 74 | eval 540
+[data] canada_large: 50 active stocks | train 2094 | select 73 | eval 533
+[data] europe_large: 50 active stocks | train 2147 | select 74 | eval 540
+[data] hk_large: 50 active stocks | train 2052 | select 71 | eval 523
+[data] india_next50: 49 active stocks | train 2053 | select 71 | eval 523
+[data] japan_large: 50 active stocks | train 2051 | select 71 | eval 513
+[data] korea_large: 50 active stocks | train 2045 | select 71 | eval 515
+[data] nifty50: 50 active stocks | train 2053 | select 71 | eval 521
+[data] uk_large: 50 active stocks | train 2109 | select 74 | eval 538
+[data] us_large: 50 active stocks | train 2101 | select 73 | eval 530
+[baselines] australia_large: {'ewma': {'energy_score': 0.8708, 'crps': 0.6093, 'pit_cov90': 0.8976, 'spread_skill_ratio': 0.8509, 'cum1d_var05_breach': 0.0492, 'cum20d_var05_breach': 0.0683, 'pit_tail_lo05': 0.0522, 'pit_tail_hi95': 0.0502}, 'ewma_cal': {'energy_score': 0.8664, 'crps': 0.614, 'pit_cov90': 0.9236, 'spread_skill_ratio': 0.9678, 'cum1d_var05_breach': 0.0373, 'cum20d_var05_breach': 0.0526, 'pit_tail_lo05': 0.0394, 'pit_tail_hi95': 0.0369, 'k': [1.132, 1.186, 1.054, 1.13, 1.214, 1.071, 1.136, 1.184, 1.047, 1.143, 1.188, 1.052, 1.144, 1.204, 1.057, 1.122, 1.232, 1.069, 1.128, 1.224]}, 'bootstrap': {'energy_score': 0.8672, 'crps': 0.6057, 'pit_cov90': 0.8921, 'spread_skill_ratio': 1.0006, 'cum1d_var05_breach': 0.0554, 'cum20d_var05_breach': 0.0741, 'pit_tail_lo05': 0.0543, 'pit_tail_hi95': 0.0536}, 'bootstrap_centered': {'energy_score': 0.8606, 'crps': 0.6024, 'pit_cov90': 0.8976, 'spread_skill_ratio': 1.0172, 'cum1d_var05_breach': 0.05, 'cum20d_var05_breach': 0.0619, 'pit_tail_lo05': 0.0495, 'pit_tail_hi95': 0.0529}}
+[baselines] canada_large: {'ewma': {'energy_score': 0.829, 'crps': 0.6065, 'pit_cov90': 0.8929, 'spread_skill_ratio': 0.8827, 'cum1d_var05_breach': 0.0488, 'cum20d_var05_breach': 0.0425, 'pit_tail_lo05': 0.0528, 'pit_tail_hi95': 0.0543}, 'ewma_cal': {'energy_score': 0.8258, 'crps': 0.6088, 'pit_cov90': 0.9164, 'spread_skill_ratio': 0.9793, 'cum1d_var05_breach': 0.0343, 'cum20d_var05_breach': 0.0326, 'pit_tail_lo05': 0.0422, 'pit_tail_hi95': 0.0414, 'k': [1.165, 1.075, 1.096, 1.186, 1.062, 1.098, 1.181, 1.057, 1.099, 1.163, 1.059, 1.105, 1.179, 1.045, 1.092, 1.154, 1.038, 1.109, 1.168, 1.035]}, 'bootstrap': {'energy_score': 0.8273, 'crps': 0.6054, 'pit_cov90': 0.8758, 'spread_skill_ratio': 1.0592, 'cum1d_var05_breach': 0.0615, 'cum20d_var05_breach': 0.0656, 'pit_tail_lo05': 0.0622, 'pit_tail_hi95': 0.062}, 'bootstrap_centered': {'energy_score': 0.8226, 'crps': 0.6037, 'pit_cov90': 0.8817, 'spread_skill_ratio': 1.0767, 'cum1d_var05_breach': 0.0551, 'cum20d_var05_breach': 0.0494, 'pit_tail_lo05': 0.0569, 'pit_tail_hi95': 0.0614}}
+[baselines] hk_large: {'ewma': {'energy_score': 0.7946, 'crps': 0.5938, 'pit_cov90': 0.8973, 'spread_skill_ratio': 0.919, 'cum1d_var05_breach': 0.0425, 'cum20d_var05_breach': 0.0385, 'pit_tail_lo05': 0.0454, 'pit_tail_hi95': 0.0573}, 'ewma_cal': {'energy_score': 0.7936, 'crps': 0.5951, 'pit_cov90': 0.9111, 'spread_skill_ratio': 0.9747, 'cum1d_var05_breach': 0.0388, 'cum20d_var05_breach': 0.0324, 'pit_tail_lo05': 0.0392, 'pit_tail_hi95': 0.0498, 'k': [1.035, 1.02, 1.098, 1.06, 1.03, 1.092, 1.05, 1.028, 1.106, 1.032, 1.044, 1.106, 1.048, 1.056, 1.109, 1.037, 1.046, 1.1, 1.04, 1.067]}, 'bootstrap': {'energy_score': 0.7905, 'crps': 0.5965, 'pit_cov90': 0.899, 'spread_skill_ratio': 1.0707, 'cum1d_var05_breach': 0.0508, 'cum20d_var05_breach': 0.0457, 'pit_tail_lo05': 0.0497, 'pit_tail_hi95': 0.0513}, 'bootstrap_centered': {'energy_score': 0.7846, 'crps': 0.5936, 'pit_cov90': 0.9052, 'spread_skill_ratio': 1.0885, 'cum1d_var05_breach': 0.0467, 'cum20d_var05_breach': 0.0382, 'pit_tail_lo05': 0.0458, 'pit_tail_hi95': 0.049}}
+[baselines] korea_large: {'ewma': {'energy_score': 0.835, 'crps': 0.6117, 'pit_cov90': 0.8876, 'spread_skill_ratio': 0.8708, 'cum1d_var05_breach': 0.0443, 'cum20d_var05_breach': 0.0277, 'pit_tail_lo05': 0.0479, 'pit_tail_hi95': 0.0645}, 'ewma_cal': {'energy_score': 0.8317, 'crps': 0.6173, 'pit_cov90': 0.9209, 'spread_skill_ratio': 1.0242, 'cum1d_var05_breach': 0.031, 'cum20d_var05_breach': 0.0135, 'pit_tail_lo05': 0.0322, 'pit_tail_hi95': 0.0469, 'k': [1.138, 1.181, 1.069, 1.165, 1.195, 1.09, 1.178, 1.218, 1.095, 1.2, 1.238, 1.101, 1.208, 1.248, 1.1, 1.205, 1.254, 1.106, 1.215, 1.285]}, 'bootstrap': {'energy_score': 0.843, 'crps': 0.6194, 'pit_cov90': 0.8056, 'spread_skill_ratio': 0.8102, 'cum1d_var05_breach': 0.0957, 'cum20d_var05_breach': 0.0937, 'pit_tail_lo05': 0.0974, 'pit_tail_hi95': 0.0971}, 'bootstrap_centered': {'energy_score': 0.838, 'crps': 0.6168, 'pit_cov90': 0.8116, 'spread_skill_ratio': 0.8207, 'cum1d_var05_breach': 0.0922, 'cum20d_var05_breach': 0.0845, 'pit_tail_lo05': 0.0932, 'pit_tail_hi95': 0.0952}}
+[baselines] uk_large: {'ewma': {'energy_score': 0.8556, 'crps': 0.6111, 'pit_cov90': 0.8962, 'spread_skill_ratio': 0.8709, 'cum1d_var05_breach': 0.0497, 'cum20d_var05_breach': 0.0554, 'pit_tail_lo05': 0.0522, 'pit_tail_hi95': 0.0517}, 'ewma_cal': {'energy_score': 0.8515, 'crps': 0.615, 'pit_cov90': 0.9235, 'spread_skill_ratio': 0.9891, 'cum1d_var05_breach': 0.0417, 'cum20d_var05_breach': 0.0415, 'pit_tail_lo05': 0.0393, 'pit_tail_hi95': 0.0372, 'k': [1.076, 1.154, 1.154, 1.085, 1.155, 1.175, 1.094, 1.137, 1.143, 1.096, 1.162, 1.132, 1.094, 1.212, 1.132, 1.094, 1.198, 1.129, 1.09, 1.192]}, 'bootstrap': {'energy_score': 0.8536, 'crps': 0.6099, 'pit_cov90': 0.8893, 'spread_skill_ratio': 1.0521, 'cum1d_var05_breach': 0.0529, 'cum20d_var05_breach': 0.0604, 'pit_tail_lo05': 0.0534, 'pit_tail_hi95': 0.0573}, 'bootstrap_centered': {'energy_score': 0.8474, 'crps': 0.6071, 'pit_cov90': 0.8954, 'spread_skill_ratio': 1.0697, 'cum1d_var05_breach': 0.0494, 'cum20d_var05_breach': 0.0537, 'pit_tail_lo05': 0.0498, 'pit_tail_hi95': 0.0548}}
+[p9_skew] markets ['nifty50', 'us_large', 'europe_large', 'india_next50', 'uk_large', 'hk_large', 'korea_large', 'australia_large', 'canada_large'] | train windows 18769 (~938 independent futures) | stock_emb=False symmetric=False center=True anchor=ewma
+    step 500/6000 {"es": 0.8083, "crps": 0.601, "cum_crps": 1.8926, "select_es": 0.7935} (98s)
+    step 1000/6000 {"es": 0.8075, "crps": 0.5994, "cum_crps": 1.8915, "select_es": 0.7938} (195s)
+    step 1500/6000 {"es": 0.8148, "crps": 0.6036, "cum_crps": 1.9078, "select_es": 0.7933} (293s)
+    step 2000/6000 {"es": 0.804, "crps": 0.5956, "cum_crps": 1.8742, "select_es": 0.7934} (390s)
+    step 2500/6000 {"es": 0.8098, "crps": 0.5998, "cum_crps": 1.8916, "select_es": 0.7932} (487s)
+    step 3000/6000 {"es": 0.8048, "crps": 0.5965, "cum_crps": 1.8788, "select_es": 0.7931} (585s)
+    step 3500/6000 {"es": 0.8105, "crps": 0.5997, "cum_crps": 1.8922, "select_es": 0.793} (683s)
+    step 4000/6000 {"es": 0.8022, "crps": 0.5944, "cum_crps": 1.8734, "select_es": 0.793} (779s)
+    step 4500/6000 {"es": 0.8101, "crps": 0.5995, "cum_crps": 1.8934, "select_es": 0.7926} (877s)
+    step 5000/6000 {"es": 0.8113, "crps": 0.6005, "cum_crps": 1.8881, "select_es": 0.7926} (975s)
+    step 5500/6000 {"es": 0.8082, "crps": 0.5981, "cum_crps": 1.8848, "select_es": 0.7926} (1072s)
+    step 6000/6000 {"es": 0.8055, "crps": 0.5956, "cum_crps": 1.8738, "select_es": 0.7928} (1170s)
+[p9_skew] australia_large (trained_market_future): {'energy_score': 0.8634, 'crps': 0.6085, 'pit_cov90': 0.8989, 'spread_skill_ratio': 0.867, 'cum1d_var05_breach': 0.0517, 'cum20d_var05_breach': 0.0625, 'pit_tail_lo05': 0.049, 'pit_tail_hi95': 0.0521, 'es_minus_ewma': -0.00737, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00295, 'dm_p_vs_ewma_cal': 0.0671, 'es_minus_bootstrap': -0.00377, 'dm_p_vs_bootstrap': 0.0815, 'es_minus_bootstrap_centered': 0.00285, 'dm_p_vs_bootstrap_centered': 0.2035, 'role': 'trained_market_future'}
+[p9_skew] canada_large (trained_market_future): {'energy_score': 0.8204, 'crps': 0.6055, 'pit_cov90': 0.9034, 'spread_skill_ratio': 0.9352, 'cum1d_var05_breach': 0.0486, 'cum20d_var05_breach': 0.0335, 'pit_tail_lo05': 0.0467, 'pit_tail_hi95': 0.0499, 'es_minus_ewma': -0.00861, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00539, 'dm_p_vs_ewma_cal': 0.0, 'es_minus_bootstrap': -0.00692, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00221, 'dm_p_vs_bootstrap_centered': 0.0707, 'role': 'trained_market_future'}
+[p9_skew] europe_large (trained_market_future): {'energy_score': 0.8089, 'crps': 0.6013, 'pit_cov90': 0.9055, 'spread_skill_ratio': 0.9525, 'cum1d_var05_breach': 0.0505, 'cum20d_var05_breach': 0.043, 'pit_tail_lo05': 0.0465, 'pit_tail_hi95': 0.0481, 'es_minus_ewma': -0.00929, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00652, 'dm_p_vs_ewma_cal': 0.0, 'es_minus_bootstrap': -0.00576, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': 0.00012, 'dm_p_vs_bootstrap_centered': 0.9077, 'role': 'trained_market_future'}
+[p9_skew] hk_large (trained_market_future): {'energy_score': 0.7886, 'crps': 0.5921, 'pit_cov90': 0.9018, 'spread_skill_ratio': 0.9432, 'cum1d_var05_breach': 0.0448, 'cum20d_var05_breach': 0.0372, 'pit_tail_lo05': 0.0436, 'pit_tail_hi95': 0.0546, 'es_minus_ewma': -0.00604, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00507, 'dm_p_vs_ewma_cal': 0.0102, 'es_minus_bootstrap': -0.00195, 'dm_p_vs_bootstrap': 0.4103, 'es_minus_bootstrap_centered': 0.00395, 'dm_p_vs_bootstrap_centered': 0.0851, 'role': 'trained_market_future'}
+[p9_skew] india_next50 (trained_market_future): {'energy_score': 0.7867, 'crps': 0.573, 'pit_cov90': 0.8928, 'spread_skill_ratio': 0.9144, 'cum1d_var05_breach': 0.0569, 'cum20d_var05_breach': 0.049, 'pit_tail_lo05': 0.0524, 'pit_tail_hi95': 0.0547, 'es_minus_ewma': -0.00685, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00408, 'dm_p_vs_ewma_cal': 0.0474, 'es_minus_bootstrap': -0.01161, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00383, 'dm_p_vs_bootstrap_centered': 0.1326, 'role': 'trained_market_future'}
+[p9_skew] japan_large (heldout_market): {'energy_score': 0.8266, 'crps': 0.6157, 'pit_cov90': 0.8926, 'spread_skill_ratio': 0.8809, 'cum1d_var05_breach': 0.0526, 'cum20d_var05_breach': 0.0375, 'pit_tail_lo05': 0.0523, 'pit_tail_hi95': 0.0551, 'es_minus_ewma': -0.0088, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.01717, 'dm_p_vs_ewma_cal': 0.0074, 'es_minus_bootstrap': -0.00389, 'dm_p_vs_bootstrap': 0.0238, 'es_minus_bootstrap_centered': 0.00162, 'dm_p_vs_bootstrap_centered': 0.3729, 'role': 'heldout_market'}
+[p9_skew] korea_large (trained_market_future): {'energy_score': 0.8298, 'crps': 0.6096, 'pit_cov90': 0.8757, 'spread_skill_ratio': 0.85, 'cum1d_var05_breach': 0.0543, 'cum20d_var05_breach': 0.0339, 'pit_tail_lo05': 0.0538, 'pit_tail_hi95': 0.0705, 'es_minus_ewma': -0.00523, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00193, 'dm_p_vs_ewma_cal': 0.4959, 'es_minus_bootstrap': -0.01325, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00823, 'dm_p_vs_bootstrap_centered': 0.011, 'role': 'trained_market_future'}
+[p9_skew] uk_large (trained_market_future): {'energy_score': 0.8472, 'crps': 0.6108, 'pit_cov90': 0.9052, 'spread_skill_ratio': 0.9142, 'cum1d_var05_breach': 0.0503, 'cum20d_var05_breach': 0.047, 'pit_tail_lo05': 0.047, 'pit_tail_hi95': 0.0478, 'es_minus_ewma': -0.00838, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00434, 'dm_p_vs_ewma_cal': 0.0001, 'es_minus_bootstrap': -0.00642, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00024, 'dm_p_vs_bootstrap_centered': 0.8451, 'role': 'trained_market_future'}
+[p9_skew] us_large (trained_market_future): {'energy_score': 0.8345, 'crps': 0.6131, 'pit_cov90': 0.8965, 'spread_skill_ratio': 0.9022, 'cum1d_var05_breach': 0.0532, 'cum20d_var05_breach': 0.0401, 'pit_tail_lo05': 0.05, 'pit_tail_hi95': 0.0536, 'es_minus_ewma': -0.00755, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00438, 'dm_p_vs_ewma_cal': 0.0833, 'es_minus_bootstrap': -0.00663, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00125, 'dm_p_vs_bootstrap_centered': 0.2911, 'role': 'trained_market_future'}

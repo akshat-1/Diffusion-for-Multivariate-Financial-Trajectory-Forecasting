@@ -1,0 +1,84 @@
+{
+  "prior_history": [
+    {
+      "epoch": 1,
+      "nll": 1.4563313211713518,
+      "dist": 0.6833652300494057
+    },
+    {
+      "epoch": 2,
+      "nll": 1.4293920653206962,
+      "dist": 0.6513619508062091
+    }
+  ],
+  "exp_r_direct_prior_0_ode_nfe": {
+    "ode_nfe": 0,
+    "end_to_end_eval_wall_sec": 0.026731082994956523,
+    "independent_coupling_displacement": 1.6058412790298462,
+    "energy_score": 0.5578299760818481,
+    "crps": 0.4428896903991699,
+    "lw_corr_fro_err": 0.3907893959681193,
+    "prior_sigma_mean": 0.9994473084807396,
+    "prior_frac_near_min": 0.0,
+    "prior_frac_near_max": 0.0,
+    "vs_total": 0.1838105171918869,
+    "vs_temp": 0.17860297858715057,
+    "vs_asset": 0.19471508264541626,
+    "vs_cross": 0.17811347544193268,
+    "cov_90": 0.8159999847412109,
+    "width_90": 2.444688081741333,
+    "cov_50": 0.4951666593551636,
+    "width_50": 1.1355829238891602,
+    "mean_rmse": 0.8561652898788452,
+    "mean_mae": 0.6658180952072144,
+    "median_rmse": 0.9124758243560791,
+    "dir_acc": 0.4995555579662323,
+    "gen_excess_kurtosis": -0.004654296768399568,
+    "real_excess_kurtosis": 1.131898082634824,
+    "gen_skew": -0.001772431879690765,
+    "real_skew": -0.14901810986482314,
+    "gen_sq_acf1": 0.0008794425557113873,
+    "real_sq_acf1": 0.023039706890303515,
+    "gen_vol_cal_mae": 0.2665963184374332,
+    "exploratory_prior_vol_corr": -0.07839118803377439
+  },
+  "static_prior_cfm_heun_sweep": {
+    "heun_nfe4": {
+      "ode_nfe": 4,
+      "eval_wall_sec": 0.13477716300985776,
+      "energy_score": 0.5594902634620667,
+      "crps": 0.4433744549751282,
+      "lw_corr_fro_err": 0.3908947324752807,
+      "straightness_cost": 3.741661203093827e-07,
+      "vs_total": 0.18295294046401978,
+      "vs_temp": 0.1780235916376114,
+      "vs_asset": 0.193198561668396,
+      "vs_cross": 0.17763665318489075,
+      "cov_90": 0.8174999952316284,
+      "width_90": 2.44496488571167,
+      "mean_rmse": 0.8586805462837219,
+      "mean_mae": 0.668372631072998,
+      "median_rmse": 0.913241982460022,
+      "dir_acc": 0.49711111187934875
+    },
+    "heun_nfe8": {
+      "ode_nfe": 8,
+      "eval_wall_sec": 0.2204926780250389,
+      "energy_score": 0.5580654740333557,
+      "crps": 0.4420211613178253,
+      "lw_corr_fro_err": 0.39097536087036133,
+      "straightness_cost": 3.681775240238494e-07,
+      "vs_total": 0.1829754114151001,
+      "vs_temp": 0.17789998650550842,
+      "vs_asset": 0.193340465426445,
+      "vs_cross": 0.17768575251102448,
+      "cov_90": 0.8167222142219543,
+      "width_90": 2.445338487625122,
+      "mean_rmse": 0.8564911484718323,
+      "mean_mae": 0.668810248374939,
+      "median_rmse": 0.915897786617279,
+      "dir_acc": 0.5000555515289307
+    }
+  },
+  "checkpoint": "outputs/smoke_stage2/stage2_matched_checkpoint.pt"
+}

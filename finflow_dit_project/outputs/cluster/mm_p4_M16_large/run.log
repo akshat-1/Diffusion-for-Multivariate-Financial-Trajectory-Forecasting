@@ -1,0 +1,53 @@
+[data] europe_large: 50 active stocks | train 2147 | select 74 | eval 540
+[data] india_next50: 49 active stocks | train 2053 | select 71 | eval 523
+[data] japan_large: 50 active stocks | train 2051 | select 71 | eval 513
+[data] nifty50: 50 active stocks | train 2053 | select 71 | eval 521
+[data] us_large: 50 active stocks | train 2101 | select 73 | eval 530
+[baselines] europe_large: {'ewma': {'energy_score': 0.8182, 'crps': 0.6017, 'pit_cov90': 0.8916, 'spread_skill_ratio': 0.8882, 'cum1d_var05_breach': 0.0509, 'cum20d_var05_breach': 0.0575, 'pit_tail_lo05': 0.0538, 'pit_tail_hi95': 0.0546}, 'ewma_cal': {'energy_score': 0.8154, 'crps': 0.6046, 'pit_cov90': 0.918, 'spread_skill_ratio': 0.9992, 'cum1d_var05_breach': 0.0377, 'cum20d_var05_breach': 0.0431, 'pit_tail_lo05': 0.0415, 'pit_tail_hi95': 0.0405, 'k': [1.146, 1.12, 1.098, 1.172, 1.107, 1.108, 1.195, 1.113, 1.094, 1.175, 1.096, 1.092, 1.178, 1.116, 1.093, 1.138, 1.098, 1.1, 1.143, 1.107]}, 'bootstrap': {'energy_score': 0.8147, 'crps': 0.599, 'pit_cov90': 0.8856, 'spread_skill_ratio': 1.0324, 'cum1d_var05_breach': 0.0552, 'cum20d_var05_breach': 0.0735, 'pit_tail_lo05': 0.0576, 'pit_tail_hi95': 0.0568}, 'bootstrap_centered': {'energy_score': 0.8088, 'crps': 0.596, 'pit_cov90': 0.8915, 'spread_skill_ratio': 1.0496, 'cum1d_var05_breach': 0.0522, 'cum20d_var05_breach': 0.0601, 'pit_tail_lo05': 0.053, 'pit_tail_hi95': 0.0555}}
+[baselines] india_next50: {'ewma': {'energy_score': 0.7936, 'crps': 0.5748, 'pit_cov90': 0.8883, 'spread_skill_ratio': 0.8866, 'cum1d_var05_breach': 0.0552, 'cum20d_var05_breach': 0.0624, 'pit_tail_lo05': 0.056, 'pit_tail_hi95': 0.0557}, 'ewma_cal': {'energy_score': 0.7908, 'crps': 0.5775, 'pit_cov90': 0.9148, 'spread_skill_ratio': 0.9926, 'cum1d_var05_breach': 0.0459, 'cum20d_var05_breach': 0.0468, 'pit_tail_lo05': 0.0427, 'pit_tail_hi95': 0.0425, 'k': [1.07, 1.08, 1.18, 1.083, 1.081, 1.203, 1.086, 1.087, 1.189, 1.08, 1.098, 1.199, 1.085, 1.094, 1.208, 1.066, 1.081, 1.24, 1.059, 1.091]}, 'bootstrap': {'energy_score': 0.7983, 'crps': 0.5833, 'pit_cov90': 0.9078, 'spread_skill_ratio': 1.1284, 'cum1d_var05_breach': 0.0506, 'cum20d_var05_breach': 0.0664, 'pit_tail_lo05': 0.0511, 'pit_tail_hi95': 0.0411}, 'bootstrap_centered': {'energy_score': 0.7905, 'crps': 0.5794, 'pit_cov90': 0.9141, 'spread_skill_ratio': 1.1507, 'cum1d_var05_breach': 0.0458, 'cum20d_var05_breach': 0.0494, 'pit_tail_lo05': 0.0457, 'pit_tail_hi95': 0.0403}}
+[baselines] japan_large: {'ewma': {'energy_score': 0.8354, 'crps': 0.6196, 'pit_cov90': 0.8932, 'spread_skill_ratio': 0.8842, 'cum1d_var05_breach': 0.0451, 'cum20d_var05_breach': 0.0388, 'pit_tail_lo05': 0.051, 'pit_tail_hi95': 0.0557}, 'ewma_cal': {'energy_score': 0.8438, 'crps': 0.6394, 'pit_cov90': 0.9467, 'spread_skill_ratio': 1.2094, 'cum1d_var05_breach': 0.0356, 'cum20d_var05_breach': 0.0148, 'pit_tail_lo05': 0.0257, 'pit_tail_hi95': 0.0276, 'k': [1.106, 1.426, 1.248, 1.129, 1.486, 1.286, 1.186, 1.571, 1.343, 1.203, 1.6, 1.357, 1.23, 1.6, 1.358, 1.224, 1.6, 1.374, 1.228, 1.6]}, 'bootstrap': {'energy_score': 0.8305, 'crps': 0.6165, 'pit_cov90': 0.8655, 'spread_skill_ratio': 0.9246, 'cum1d_var05_breach': 0.0664, 'cum20d_var05_breach': 0.0611, 'pit_tail_lo05': 0.067, 'pit_tail_hi95': 0.0675}, 'bootstrap_centered': {'energy_score': 0.825, 'crps': 0.6133, 'pit_cov90': 0.8714, 'spread_skill_ratio': 0.9385, 'cum1d_var05_breach': 0.0613, 'cum20d_var05_breach': 0.048, 'pit_tail_lo05': 0.0618, 'pit_tail_hi95': 0.0667}}
+[baselines] us_large: {'ewma': {'energy_score': 0.8421, 'crps': 0.6147, 'pit_cov90': 0.8934, 'spread_skill_ratio': 0.8803, 'cum1d_var05_breach': 0.0503, 'cum20d_var05_breach': 0.0454, 'pit_tail_lo05': 0.0532, 'pit_tail_hi95': 0.0534}, 'ewma_cal': {'energy_score': 0.8389, 'crps': 0.6192, 'pit_cov90': 0.9237, 'spread_skill_ratio': 1.0167, 'cum1d_var05_breach': 0.0353, 'cum20d_var05_breach': 0.032, 'pit_tail_lo05': 0.0386, 'pit_tail_hi95': 0.0377, 'k': [1.169, 1.09, 1.179, 1.177, 1.09, 1.202, 1.174, 1.096, 1.192, 1.187, 1.098, 1.22, 1.184, 1.101, 1.189, 1.186, 1.089, 1.182, 1.19, 1.088]}, 'bootstrap': {'energy_score': 0.8411, 'crps': 0.6122, 'pit_cov90': 0.8748, 'spread_skill_ratio': 0.9867, 'cum1d_var05_breach': 0.0589, 'cum20d_var05_breach': 0.0666, 'pit_tail_lo05': 0.0615, 'pit_tail_hi95': 0.0637}, 'bootstrap_centered': {'energy_score': 0.8358, 'crps': 0.6097, 'pit_cov90': 0.8808, 'spread_skill_ratio': 1.0021, 'cum1d_var05_breach': 0.0533, 'cum20d_var05_breach': 0.0498, 'pit_tail_lo05': 0.0557, 'pit_tail_hi95': 0.0634}}
+[p4] markets ['nifty50', 'us_large', 'europe_large', 'india_next50'] | train windows 8354 (~418 independent futures) | stock_emb=False
+Traceback (most recent call last):
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/scripts/multimarket_scaling.py", line 201, in <module>
+    main()
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/scripts/multimarket_scaling.py", line 174, in main
+    enc, gen, hist, wall, best = train(cfg, None, None, None, targs, True, device, select_fn=select_fn, ds=train_ds,
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/scripts/train_score_generator.py", line 163, in train
+    ens = gen(z, xi, ctx, sec, std, chol)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/finflow_dit/models/score_generator.py", line 89, in forward
+    both = self._f(torch.cat([z, -z], 1), torch.cat([xi, -xi], 1), ctx, sector_ids, std_norm, chol)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/finflow_dit/models/score_generator.py", line 104, in _f
+    out = self.net(inp.reshape(B * M, Hp, N, 3 * p), torch.zeros(B * M, device=z.device), fctx,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/finflow_dit/models/patched_dit.py", line 198, in forward
+    x = blk(
+        ^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/finflow_dit/models/patched_dit.py", line 101, in forward
+    h3 = self._modulate(self.norm3(x), s3, sc3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/finflow_dit/models/patched_dit.py", line 79, in _modulate
+    return x * (1.0 + scale.unsqueeze(1)) + shift.unsqueeze(1)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 126.00 MiB. GPU 0 has a total capacity of 31.74 GiB of which 120.06 MiB is free. Including non-PyTorch memory, this process has 31.46 GiB memory in use. Of the allocated memory 30.70 GiB is allocated by PyTorch, and 407.79 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

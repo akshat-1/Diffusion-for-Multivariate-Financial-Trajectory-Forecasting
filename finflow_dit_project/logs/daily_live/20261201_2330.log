@@ -1,0 +1,328 @@
+
+=== NIFTY 50 daily (2026-12-01 23:30:17 IST)
+Downloaded ADANIENT.NS     | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ADANIPORTS.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded APOLLOHOSP.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ASIANPAINT.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded AXISBANK.NS     | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded BAJAJ-AUTO.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded BAJAJFINSV.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded BAJFINANCE.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded BEL.NS          | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded BHARTIARTL.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded BSE.NS          | rows=2426 | 2017-02-03 -> 2026-12-01
+Downloaded CIPLA.NS        | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded COALINDIA.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded DRREDDY.NS      | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded EICHERMOT.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ETERNAL.NS      | rows=1324 | 2021-07-23 -> 2026-12-01
+Downloaded GRASIM.NS       | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded HCLTECH.NS      | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded HDFCBANK.NS     | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded HDFCLIFE.NS     | rows=2231 | 2017-11-17 -> 2026-12-01
+Downloaded HINDALCO.NS     | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded HINDUNILVR.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ICICIBANK.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded INDIGO.NS       | rows=2729 | 2015-11-10 -> 2026-12-01
+Downloaded INFY.NS         | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ITC.NS          | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded JIOFIN.NS       | rows= 809 | 2023-08-21 -> 2026-12-01
+Downloaded JSWSTEEL.NS     | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded KOTAKBANK.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded LT.NS           | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded M&M.NS          | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded MARUTI.NS       | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded MAXHEALTH.NS    | rows=1553 | 2020-08-21 -> 2026-12-01
+Downloaded NESTLEIND.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded NTPC.NS         | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ONGC.NS         | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded POWERGRID.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded RELIANCE.NS     | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded SBILIFE.NS      | rows=2263 | 2017-10-03 -> 2026-12-01
+Downloaded SBIN.NS         | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded SHRIRAMFIN.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded SUNPHARMA.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TATACONSUM.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TATASTEEL.NS    | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TCS.NS          | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TECHM.NS        | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TITAN.NS        | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TMPV.NS         | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded TRENT.NS        | rows=3185 | 2014-01-01 -> 2026-12-01
+Downloaded ULTRACEMCO.NS   | rows=3185 | 2014-01-01 -> 2026-12-01
+
+Saved data/live/nifty50_live.csv.download.csv: 150,290 rows, 50 tickers, 3185 trading days.
+[fetch] data/live/nifty50_live.csv: 50 tickers, last complete session 2026-12-01
+[forecast] already registered: scoregen_mm_p4_skew-6bd11b9c4d13 @ 2026-12-01 (write-once, skipping)
+[forecast] already registered: scoregen_anchor_real-edb168708139 @ 2026-12-01 (write-once, skipping)
+[forecast] already registered: scoregen_noanchor_real-fbd0718feaf6 @ 2026-12-01 (write-once, skipping)
+[forecast] already registered: stage2-06c13a42eb03 @ 2026-12-01 (write-once, skipping)
+[score] 7 forecasts scored (0 final, 7 partially realized)
+
+[report] scoregen_anchor_real-edb168708139: 2 forecasts (0 final, 2 pending) | 2026-11-27 -> 2026-12-01
+
+[report] scoregen_mm_p4_skew-6bd11b9c4d13: 1 forecasts (0 final, 1 pending) | 2026-12-01 -> 2026-12-01
+
+[report] scoregen_noanchor_real-fbd0718feaf6: 2 forecasts (0 final, 2 pending) | 2026-11-27 -> 2026-12-01
+
+[report] stage2-06c13a42eb03: 2 forecasts (0 final, 2 pending) | 2026-11-27 -> 2026-12-01
+=== exit 0
+
+=== cross-market register (2026-12-01 23:30:54 IST)
+[us_large] downloading ...
+Downloaded JPM             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded BAC             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded WFC             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded GS              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded MS              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded V               | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded MA              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded BRK-B           | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded AXP             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded C               | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded AAPL            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded MSFT            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded NVDA            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded GOOGL           | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded META            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded AVGO            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded ORCL            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded CSCO            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded IBM             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded VZ              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded XOM             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded CVX             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded COP             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded NEE             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded DUK             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded SO              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded TSLA            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded GM              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded F               | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded AMZN            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded WMT             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded PG              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded KO              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded PEP             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded COST            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded MCD             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded HD              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded NKE             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded UNH             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded JNJ             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded LLY             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded MRK             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded ABBV            | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded PFE             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded LIN             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded FCX             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded NUE             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded CAT             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded HON             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded GE              | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded UNP             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded RTX             | rows=1066 | 2022-09-01 -> 2026-12-01
+Downloaded BA              | rows=1066 | 2022-09-01 -> 2026-12-01
+
+Saved data/cross_market/us_large.csv.download.csv: 56,498 rows, 53 tickers, 1066 trading days.
+[us_large] 50 stocks, 1065 days, scored origins 2024-09-19 -> 2026-10-30 (531), latest session 2026-11-30
+[us_large] latest origin 2026-11-30: 0 new forecasts written, 4 already registered (write-once)
+[europe_large] downloading ...
+Downloaded ALV.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded BNP.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SAN.MC          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded INGA.AS         | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ISP.MI          | rows=1080 | 2022-09-01 -> 2026-12-01
+Downloaded UCG.MI          | rows=1080 | 2022-09-01 -> 2026-12-01
+Downloaded CS.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded MUV2.DE         | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded DB1.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded BBVA.MC         | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ASML.AS         | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SAP.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded IFX.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded DTE.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded NOKIA.HE        | rows=1069 | 2022-09-01 -> 2026-12-01
+Downloaded CAP.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded TTE.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ENI.MI          | rows=1080 | 2022-09-01 -> 2026-12-01
+Downloaded ENEL.MI         | rows=1080 | 2022-09-01 -> 2026-12-01
+Downloaded IBE.MC          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ENGI.PA         | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded EOAN.DE         | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded MBG.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded BMW.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded VOW3.DE         | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded STLAM.MI        | rows=1080 | 2022-09-01 -> 2026-12-01
+Downloaded RACE.MI         | rows=1080 | 2022-09-01 -> 2026-12-01
+Downloaded MC.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded OR.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded RMS.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded KER.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ABI.BR          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded AD.AS           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ITX.MC          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded ADS.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded BN.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded RI.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SAN.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded BAYN.DE         | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded PHIA.AS         | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded EL.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded FRE.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded BAS.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded AI.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded MT.AS           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SGO.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SIE.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded AIR.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SU.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded SAF.PA          | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded DG.PA           | rows=1087 | 2022-09-01 -> 2026-12-01
+Downloaded RHM.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+Downloaded DHL.DE          | rows=1083 | 2022-09-01 -> 2026-12-01
+
+Saved data/cross_market/europe_large.csv.download.csv: 57,483 rows, 53 tickers, 1087 trading days.
+[europe_large] 50 stocks, 1087 days, scored origins 2024-09-19 -> 2026-11-03 (542), latest session 2026-12-01
+[europe_large] latest origin 2026-12-01: 4 new forecasts written, 0 already registered (write-once)
+[japan_large] downloading ...
+Downloaded 8306.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8316.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8411.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8766.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8591.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8604.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6758.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9984.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9432.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9433.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6861.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8035.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6857.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6501.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6702.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6098.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 5020.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 1605.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9501.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9503.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7203.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7267.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7201.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6902.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7269.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7270.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9983.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 2914.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 3382.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4452.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 2502.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7974.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4502.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4568.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4519.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4503.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4543.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4063.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 5401.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 4901.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 3407.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8001.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8058.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 8031.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6367.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6301.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 7011.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6954.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 9020.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+Downloaded 6273.T          | rows=1036 | 2022-09-01 -> 2026-11-30
+
+Saved data/cross_market/japan_large.csv.download.csv: 51,800 rows, 50 tickers, 1036 trading days.
+[japan_large] 50 stocks, 1036 days, scored origins 2024-09-19 -> 2026-10-29 (513), latest session 2026-11-30
+[japan_large] latest origin 2026-11-30: 0 new forecasts written, 4 already registered (write-once)
+[india_next50] downloading ...
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: LTIM.NS"}}}
+$LTIM.NS: possibly delisted; no timezone found
+
+1 Failed download:
+['LTIM.NS']: possibly delisted; no timezone found
+Downloaded BANKBARODA.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded CANBK.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded PNB.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded CHOLAFIN.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded ICICIGI.NS      | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded ICICIPRULI.NS   | rows=  92 | 2026-07-17 -> 2026-11-30
+Downloaded PFC.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded RECLTD.NS       | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded LICI.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded BAJAJHLDNG.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded INDUSINDBK.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded NAUKRI.NS       | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded WIPRO.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded INDUSTOWER.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded ADANIGREEN.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded ADANIPOWER.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded TATAPOWER.NS    | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded GAIL.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded IOC.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded BPCL.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded NHPC.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded TVSMOTOR.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded HEROMOTOCO.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded MOTHERSON.NS    | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded BOSCHLTD.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded BRITANNIA.NS    | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded DABUR.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded GODREJCP.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded MARICO.NS       | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded UNITDSPR.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded VBL.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded HAVELLS.NS      | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded DMART.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded PIDILITIND.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded TORNTPHARM.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded ZYDUSLIFE.NS    | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded DIVISLAB.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded LUPIN.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded VEDL.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded JINDALSTEL.NS   | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded AMBUJACEM.NS    | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded SHREECEM.NS     | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded NMDC.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded DLF.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded LODHA.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded SIEMENS.NS      | rows=1048 | 2022-09-01 -> 2026-12-01
+Downloaded IRCTC.NS        | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded IRFC.NS         | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded HAL.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+Downloaded ABB.NS          | rows=1049 | 2022-09-01 -> 2026-12-01
+
+Saved data/cross_market/india_next50.csv.download.csv: 51,492 rows, 50 tickers, 1049 trading days.
+Skipped tickers: [('LTIM.NS', 'empty')]
+[india_next50] 50 stocks, 1049 days, scored origins 2024-09-19 -> 2026-10-30 (524), latest session 2026-12-01
+[india_next50] latest origin 2026-12-01: 0 new forecasts written, 4 already registered (write-once)
+=== exit 0
+
+=== cross-market score+report (2026-12-01 23:32:49 IST)
+[us_large] scored 7 forecasts (0 final, 7 partial) against data to 2026-11-30
+[us_large] scoregen_anchor_real-edb168708139: 2 forecasts (0 final, 2 pending)
+[us_large] scoregen_mm_p4_skew-6bd11b9c4d13: 1 forecasts (0 final, 1 pending)
+[us_large] scoregen_noanchor_real-fbd0718feaf6: 2 forecasts (0 final, 2 pending)
+[us_large] stage2-06c13a42eb03: 2 forecasts (0 final, 2 pending)
+[europe_large] scored 11 forecasts (0 final, 11 partial) against data to 2026-12-01
+[europe_large] scoregen_anchor_real-edb168708139: 3 forecasts (0 final, 3 pending)
+[europe_large] scoregen_mm_p4_skew-6bd11b9c4d13: 2 forecasts (0 final, 2 pending)
+[europe_large] scoregen_noanchor_real-fbd0718feaf6: 3 forecasts (0 final, 3 pending)
+[europe_large] stage2-06c13a42eb03: 3 forecasts (0 final, 3 pending)
+[japan_large] scored 4 forecasts (0 final, 4 partial) against data to 2026-11-30
+[japan_large] scoregen_anchor_real-edb168708139: 1 forecasts (0 final, 1 pending)
+[japan_large] scoregen_mm_p4_skew-6bd11b9c4d13: 1 forecasts (0 final, 1 pending)
+[japan_large] scoregen_noanchor_real-fbd0718feaf6: 1 forecasts (0 final, 1 pending)
+[japan_large] stage2-06c13a42eb03: 1 forecasts (0 final, 1 pending)
+[india_next50] scored 7 forecasts (0 final, 7 partial) against data to 2026-12-01
+[india_next50] scoregen_anchor_real-edb168708139: 2 forecasts (0 final, 2 pending)
+[india_next50] scoregen_mm_p4_skew-6bd11b9c4d13: 1 forecasts (0 final, 1 pending)
+[india_next50] scoregen_noanchor_real-fbd0718feaf6: 2 forecasts (0 final, 2 pending)
+[india_next50] stage2-06c13a42eb03: 2 forecasts (0 final, 2 pending)
+=== exit 0
+=== done 2026-12-01 23:32:52 IST

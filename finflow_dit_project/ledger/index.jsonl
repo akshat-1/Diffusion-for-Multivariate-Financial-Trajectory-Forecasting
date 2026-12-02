@@ -1,0 +1,7 @@
+{"model_id": "scoregen_anchor_real-edb168708139", "origin_date": "2026-11-27", "path": "ledger/forecasts/scoregen_anchor_real-edb168708139/2026-11-27.npz", "created_utc": "2026-11-30T07:17:52+00:00"}
+{"model_id": "scoregen_noanchor_real-fbd0718feaf6", "origin_date": "2026-11-27", "path": "ledger/forecasts/scoregen_noanchor_real-fbd0718feaf6/2026-11-27.npz", "created_utc": "2026-11-30T07:17:53+00:00"}
+{"model_id": "stage2-06c13a42eb03", "origin_date": "2026-11-27", "path": "ledger/forecasts/stage2-06c13a42eb03/2026-11-27.npz", "created_utc": "2026-11-30T07:17:55+00:00"}
+{"model_id": "scoregen_mm_p4_skew-6bd11b9c4d13", "origin_date": "2026-12-01", "path": "ledger/forecasts/scoregen_mm_p4_skew-6bd11b9c4d13/2026-12-01.npz", "created_utc": "2026-12-01T16:02:04+00:00"}
+{"model_id": "scoregen_anchor_real-edb168708139", "origin_date": "2026-12-01", "path": "ledger/forecasts/scoregen_anchor_real-edb168708139/2026-12-01.npz", "created_utc": "2026-12-01T16:02:05+00:00"}
+{"model_id": "scoregen_noanchor_real-fbd0718feaf6", "origin_date": "2026-12-01", "path": "ledger/forecasts/scoregen_noanchor_real-fbd0718feaf6/2026-12-01.npz", "created_utc": "2026-12-01T16:02:06+00:00"}
+{"model_id": "stage2-06c13a42eb03", "origin_date": "2026-12-01", "path": "ledger/forecasts/stage2-06c13a42eb03/2026-12-01.npz", "created_utc": "2026-12-01T16:02:09+00:00"}

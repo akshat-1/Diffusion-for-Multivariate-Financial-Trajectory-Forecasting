@@ -1,0 +1,154 @@
+{
+  "us_large": {
+    "scoregen_anchor_real-edb168708139": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_mm_p4_skew-6bd11b9c4d13": {
+      "n_forecasts": 1,
+      "n_final": 0,
+      "n_pending": 1,
+      "first_origin": "2026-11-30",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_noanchor_real-fbd0718feaf6": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "stage2-06c13a42eb03": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    }
+  },
+  "europe_large": {
+    "scoregen_anchor_real-edb168708139": {
+      "n_forecasts": 3,
+      "n_final": 0,
+      "n_pending": 3,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_mm_p4_skew-6bd11b9c4d13": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-30",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_noanchor_real-fbd0718feaf6": {
+      "n_forecasts": 3,
+      "n_final": 0,
+      "n_pending": 3,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "stage2-06c13a42eb03": {
+      "n_forecasts": 3,
+      "n_final": 0,
+      "n_pending": 3,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    }
+  },
+  "japan_large": {
+    "scoregen_anchor_real-edb168708139": {
+      "n_forecasts": 1,
+      "n_final": 0,
+      "n_pending": 1,
+      "first_origin": "2026-11-30",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_mm_p4_skew-6bd11b9c4d13": {
+      "n_forecasts": 1,
+      "n_final": 0,
+      "n_pending": 1,
+      "first_origin": "2026-11-30",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_noanchor_real-fbd0718feaf6": {
+      "n_forecasts": 1,
+      "n_final": 0,
+      "n_pending": 1,
+      "first_origin": "2026-11-30",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "stage2-06c13a42eb03": {
+      "n_forecasts": 1,
+      "n_final": 0,
+      "n_pending": 1,
+      "first_origin": "2026-11-30",
+      "last_origin": "2026-11-30",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    }
+  },
+  "india_next50": {
+    "scoregen_anchor_real-edb168708139": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_mm_p4_skew-6bd11b9c4d13": {
+      "n_forecasts": 1,
+      "n_final": 0,
+      "n_pending": 1,
+      "first_origin": "2026-12-01",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "scoregen_noanchor_real-fbd0718feaf6": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    },
+    "stage2-06c13a42eb03": {
+      "n_forecasts": 2,
+      "n_final": 0,
+      "n_pending": 2,
+      "first_origin": "2026-11-27",
+      "last_origin": "2026-12-01",
+      "mean_scores_final": {},
+      "diebold_mariano": {}
+    }
+  }
+}

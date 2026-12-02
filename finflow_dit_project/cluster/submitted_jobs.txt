@@ -1,0 +1,2 @@
+2026-11-30 2716965.hn1 ff_conv (cluster/ff_4gpu.cmd): syn_sym_200k_M16 | syn_sym_20k_M16_lr6e-4 | mm_p4_M16 | mm_p4_M16_large -> ~/scratch/finflow/finflow_dit_project/outputs/cluster/
+2026-12-01 ff_conv2 (cluster/ff_4gpu_r2.cmd, afterany:2716965): r2_syn_sym_200k_M16 | r2_syn_sym_20k_M16_lr6e-4 | r2_syn_sym_20k_M16_lr2e-4 | r2_mm_p4_M16_large

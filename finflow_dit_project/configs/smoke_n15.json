@@ -1,0 +1,167 @@
+{
+  "seed": 42,
+  "device": "auto",
+  "use_bf16_autocast": true,
+  "data": {
+    "source": "synthetic",
+    "csv_path": null,
+    "num_days": 600,
+    "num_assets": 15,
+    "num_sectors": 4,
+    "cal_prefix_days": 100,
+    "lookback": 60,
+    "horizon": 20,
+    "patch_size": 4,
+    "vol_window": 20,
+    "vol_floor_percentile": 5.0,
+    "train_frac": 0.65,
+    "val_frac": 0.15,
+    "purge_gap": 25,
+    "block_a_stride": 5
+  },
+  "model": {
+    "in_features": 12,
+    "d_h": 64,
+    "d_model": 64,
+    "temp_layers": 1,
+    "temp_heads": 4,
+    "gnn_layers": 1,
+    "gnn_heads": 4,
+    "dit_layers": 2,
+    "dit_heads": 4,
+    "dropout": 0.1,
+    "prior_hidden_dim": 64,
+    "prior_sigma_min": 0.2,
+    "prior_sigma_max": 4.0
+  },
+  "stage1": {
+    "epochs": 2,
+    "batch_size": 8,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "ema_decay": 0.999,
+    "cfm_loss_type": "mse",
+    "time_sampling": "uniform",
+    "eval_ensemble_size": 8,
+    "eval_nfe_budgets": [
+      4,
+      8
+    ],
+    "eval_solvers": [
+      "euler",
+      "heun"
+    ],
+    "rollout_chunk_size": 32,
+    "out_dir": "outputs/smoke_stage1"
+  },
+  "stage2": {
+    "prior_epochs": 2,
+    "static_cfm_epochs": 2,
+    "batch_size": 8,
+    "prior_lr": 0.0005,
+    "dit_lr": 0.0002,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "ema_prior_decay": 0.995,
+    "ema_dit_decay": 0.999,
+    "lambda_nll": 1.0,
+    "lambda_dist": 0.5,
+    "dist_loss_type": "sw2",
+    "sw2_projections": 64,
+    "sinkhorn_eps": 0.1,
+    "neighborhood_size": 12,
+    "eval_ensemble_size": 8,
+    "eval_nfe_budgets": [
+      4,
+      8
+    ],
+    "rollout_chunk_size": 32,
+    "out_dir": "outputs/smoke_stage2",
+    "dist_scope": "local",
+    "num_groups_per_step": 2,
+    "eval_solvers": [
+      "euler",
+      "heun"
+    ],
+    "lr_schedule": "cosine",
+    "eta_min": 1e-05,
+    "knn_chunk_size": 4096
+  },
+  "alt": {
+    "out_dir": "outputs/smoke_alt",
+    "coupling": "ot",
+    "cfm_sampler": "neighborhood",
+    "cfm_group_size": 8,
+    "cfm_groups_per_step": 1,
+    "ot_delta_context": 0.05,
+    "ot_lambda_h": 0.25,
+    "ot_eps": 0.1,
+    "ot_iters": 60,
+    "dit_lr": 0.0002,
+    "prior_lr": 0.0005,
+    "eta_min": 1e-05,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "ema_prior_decay": 0.995,
+    "ema_dit_decay": 0.999,
+    "block_a_stride": 5,
+    "prior_group_size": 8,
+    "prior_groups_per_step": 2,
+    "lambda_nll": 1.0,
+    "lambda_dist": 0.5,
+    "dist_loss_type": "sw2",
+    "sw2_projections": 32,
+    "lambda_straight": "auto",
+    "straight_grad_ratio_target": 0.5,
+    "rloo_mode": "independent",
+    "rloo_M": 4,
+    "rloo_K": 2,
+    "kl_reference": "moving",
+    "kl_delta": 0.03,
+    "kl_dual": true,
+    "beta_init": 1.0,
+    "eta_beta": 0.5,
+    "beta_min": 0.05,
+    "beta_max": 50.0,
+    "outer_iters": 2,
+    "prior_epochs": 1,
+    "generator_epochs": 1,
+    "calibration_epochs": 1,
+    "rho": 0.7,
+    "val_ensemble_size": 4,
+    "val_configs": [
+      [
+        "heun",
+        4
+      ]
+    ],
+    "select_config": "heun_nfe4",
+    "eval_ensemble_size": 4,
+    "eval_solvers": [
+      "euler",
+      "heun"
+    ],
+    "eval_nfe_budgets": [
+      4
+    ],
+    "rollout_chunk_size": 64,
+    "coupling_study_epochs": 1,
+    "rloo_check_epochs": 1,
+    "rloo_variance_Ms": [
+      4,
+      8
+    ],
+    "rloo_variance_repeats": 3,
+    "straight_eval_items": 8,
+    "straight_eval_samples": 2,
+    "spearman_items": 8,
+    "spearman_Ks": [
+      2,
+      4
+    ],
+    "mc_kl_pairs": 4,
+    "mc_kl_samples": 8,
+    "rloo_variance_contexts": 2
+  }
+}

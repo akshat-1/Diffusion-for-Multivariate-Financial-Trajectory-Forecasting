@@ -1,0 +1,36 @@
+[data] real: train origins 1852, eval origins 427
+[data] EWMA/LW factors in 2s
+[baselines] {'ewma': {'energy_score': 0.7817, 'crps': 0.5701, 'pit_cov90': 0.8961, 'spread_skill_ratio': 0.8943, 'cum1d_var05_breach': 0.0411, 'cum20d_var05_breach': 0.0268, 'pit_tail_lo05': 0.0425, 'pit_tail_hi95': 0.0614}, 'ewma_report_half': {'energy_score': 0.8234, 'crps': 0.595, 'pit_cov90': 0.8927, 'spread_skill_ratio': 0.869, 'cum1d_var05_breach': 0.0413, 'cum20d_var05_breach': 0.0185, 'pit_tail_lo05': 0.0416, 'pit_tail_hi95': 0.0657}}
+[anchor_init] training (0 steps)
+[anchor_init] EVAL {'energy_score': 0.782, 'crps': 0.5703, 'pit_cov90': 0.8961, 'spread_skill_ratio': 0.8945, 'cum1d_var05_breach': 0.0421, 'cum20d_var05_breach': 0.028, 'pit_tail_lo05': 0.0423, 'pit_tail_hi95': 0.0616}
+[anchor_init] REPORT-HALF {'energy_score': 0.8242, 'crps': 0.5957, 'pit_cov90': 0.8926, 'spread_skill_ratio': 0.8688, 'cum1d_var05_breach': 0.041, 'cum20d_var05_breach': 0.0185, 'pit_tail_lo05': 0.0415, 'pit_tail_hi95': 0.0659}
+[es_anchor] training (6000 steps)
+    step 500/6000 {"es": 0.7971, "crps": 0.5959, "cum_crps": 1.8939, "select_es": 0.7484} (92s)
+    step 1000/6000 {"es": 0.7967, "crps": 0.596, "cum_crps": 1.8852, "select_es": 0.7477} (183s)
+    step 1500/6000 {"es": 0.7931, "crps": 0.5934, "cum_crps": 1.8374, "select_es": 0.7503} (274s)
+    step 2000/6000 {"es": 0.7883, "crps": 0.5897, "cum_crps": 1.6874, "select_es": 0.7525} (366s)
+    step 2500/6000 {"es": 0.7817, "crps": 0.5849, "cum_crps": 1.475, "select_es": 0.756} (457s)
+    step 3000/6000 {"es": 0.7762, "crps": 0.5812, "cum_crps": 1.2666, "select_es": 0.7608} (549s)
+    step 3500/6000 {"es": 0.7701, "crps": 0.5772, "cum_crps": 1.1291, "select_es": 0.7648} (640s)
+    step 4000/6000 {"es": 0.7663, "crps": 0.5741, "cum_crps": 1.0447, "select_es": 0.7666} (731s)
+    step 4500/6000 {"es": 0.7621, "crps": 0.571, "cum_crps": 0.986, "select_es": 0.7686} (822s)
+    step 5000/6000 {"es": 0.7616, "crps": 0.5706, "cum_crps": 0.949, "select_es": 0.7698} (914s)
+    step 5500/6000 {"es": 0.7599, "crps": 0.5694, "cum_crps": 0.9247, "select_es": 0.7705} (1005s)
+    step 6000/6000 {"es": 0.7583, "crps": 0.5681, "cum_crps": 0.9123, "select_es": 0.7711} (1096s)
+[es_anchor] EVAL {'energy_score': 0.7795, 'crps': 0.5708, 'pit_cov90': 0.9046, 'spread_skill_ratio': 0.9336, 'cum1d_var05_breach': 0.0482, 'cum20d_var05_breach': 0.037, 'pit_tail_lo05': 0.0444, 'pit_tail_hi95': 0.051}
+[es_anchor] REPORT-HALF {'energy_score': 0.8205, 'crps': 0.596, 'pit_cov90': 0.9034, 'spread_skill_ratio': 0.9145, 'cum1d_var05_breach': 0.0468, 'cum20d_var05_breach': 0.0235, 'pit_tail_lo05': 0.0426, 'pit_tail_hi95': 0.054}
+[es_noanchor] training (6000 steps)
+    step 500/6000 {"es": 0.7978, "crps": 0.5978, "cum_crps": 1.9009, "select_es": 0.7481} (91s)
+    step 1000/6000 {"es": 0.7979, "crps": 0.598, "cum_crps": 1.8958, "select_es": 0.7479} (182s)
+    step 1500/6000 {"es": 0.7939, "crps": 0.5952, "cum_crps": 1.8352, "select_es": 0.7542} (274s)
+    step 2000/6000 {"es": 0.7886, "crps": 0.5912, "cum_crps": 1.672, "select_es": 0.755} (366s)
+    step 2500/6000 {"es": 0.7799, "crps": 0.5848, "cum_crps": 1.3989, "select_es": 0.7617} (458s)
+    step 3000/6000 {"es": 0.7721, "crps": 0.579, "cum_crps": 1.1693, "select_es": 0.7697} (550s)
+    step 3500/6000 {"es": 0.7654, "crps": 0.5742, "cum_crps": 1.0467, "select_es": 0.7751} (642s)
+    step 4000/6000 {"es": 0.7619, "crps": 0.5713, "cum_crps": 0.9746, "select_es": 0.7786} (734s)
+    step 4500/6000 {"es": 0.7578, "crps": 0.5684, "cum_crps": 0.9259, "select_es": 0.7801} (825s)
+    step 5000/6000 {"es": 0.7574, "crps": 0.568, "cum_crps": 0.8961, "select_es": 0.7812} (917s)
+    step 5500/6000 {"es": 0.7558, "crps": 0.5667, "cum_crps": 0.8743, "select_es": 0.7818} (1009s)
+    step 6000/6000 {"es": 0.7544, "crps": 0.5656, "cum_crps": 0.8646, "select_es": 0.7822} (1100s)
+[es_noanchor] EVAL {'energy_score': 0.7796, 'crps': 0.573, 'pit_cov90': 0.9106, 'spread_skill_ratio': 0.9443, 'cum1d_var05_breach': 0.047, 'cum20d_var05_breach': 0.0373, 'pit_tail_lo05': 0.0417, 'pit_tail_hi95': 0.0477}
+[es_noanchor] REPORT-HALF {'energy_score': 0.8207, 'crps': 0.5974, 'pit_cov90': 0.9011, 'spread_skill_ratio': 0.8976, 'cum1d_var05_breach': 0.0497, 'cum20d_var05_breach': 0.0267, 'pit_tail_lo05': 0.044, 'pit_tail_hi95': 0.0549}

@@ -1,0 +1,77 @@
+[data] europe_large: 50 active stocks | train 2147 | select 74 | eval 540
+[data] india_next50: 49 active stocks | train 2053 | select 71 | eval 523
+[data] japan_large: 50 active stocks | train 2051 | select 71 | eval 513
+[data] nifty50: 50 active stocks | train 2053 | select 71 | eval 521
+[data] us_large: 50 active stocks | train 2101 | select 73 | eval 530
+[p1] markets ['nifty50'] | train windows 2053 (~103 independent futures) | stock_emb=False
+    step 500/6000 {"es": 0.7928, "crps": 0.5914, "cum_crps": 1.8985, "select_es": 0.8115} (144s)
+    step 1000/6000 {"es": 0.7939, "crps": 0.5924, "cum_crps": 1.9034, "select_es": 0.8109} (287s)
+    step 1500/6000 {"es": 0.7901, "crps": 0.5899, "cum_crps": 1.8964, "select_es": 0.8102} (431s)
+    step 2000/6000 {"es": 0.792, "crps": 0.5912, "cum_crps": 1.8991, "select_es": 0.8101} (575s)
+    step 2500/6000 {"es": 0.7902, "crps": 0.5903, "cum_crps": 1.8934, "select_es": 0.81} (719s)
+    step 3000/6000 {"es": 0.7913, "crps": 0.5905, "cum_crps": 1.8976, "select_es": 0.8108} (862s)
+    step 3500/6000 {"es": 0.7852, "crps": 0.5863, "cum_crps": 1.8767, "select_es": 0.8109} (1005s)
+    step 4000/6000 {"es": 0.7861, "crps": 0.5868, "cum_crps": 1.8723, "select_es": 0.8104} (1207s)
+    step 4500/6000 {"es": 0.786, "crps": 0.5866, "cum_crps": 1.8663, "select_es": 0.8096} (1478s)
+    step 5000/6000 {"es": 0.7841, "crps": 0.5851, "cum_crps": 1.8648, "select_es": 0.8091} (1651s)
+    step 5500/6000 {"es": 0.7838, "crps": 0.5848, "cum_crps": 1.8642, "select_es": 0.8088} (1797s)
+    step 6000/6000 {"es": 0.7848, "crps": 0.5856, "cum_crps": 1.866, "select_es": 0.8089} (1970s)
+[W1130 19:05:42.017846832 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1025507328 bytes (free: 404357120, total: 6085541888).
+[p1] europe_large (unseen_market): {'energy_score': 0.8206, 'crps': 0.6022, 'pit_cov90': 0.8797, 'spread_skill_ratio': 0.9184, 'cum1d_var05_breach': 0.0629, 'cum20d_var05_breach': 0.0604, 'pit_tail_lo05': 0.0585, 'pit_tail_hi95': 0.0618, 'es_minus_ewma': 0.00243, 'dm_p_vs_ewma': 0.0489, 'es_minus_ewma_cal': 0.00521, 'dm_p_vs_ewma_cal': 0.0043, 'es_minus_bootstrap': 0.00597, 'dm_p_vs_bootstrap': 0.0013, 'es_minus_bootstrap_centered': 0.01185, 'dm_p_vs_bootstrap_centered': 0.0, 'role': 'unseen_market'}
+[p1] india_next50 (unseen_market): {'energy_score': 0.795, 'crps': 0.5769, 'pit_cov90': 0.8895, 'spread_skill_ratio': 0.9919, 'cum1d_var05_breach': 0.0596, 'cum20d_var05_breach': 0.0493, 'pit_tail_lo05': 0.0563, 'pit_tail_hi95': 0.0542, 'es_minus_ewma': 0.00145, 'dm_p_vs_ewma': 0.5843, 'es_minus_ewma_cal': 0.00421, 'dm_p_vs_ewma_cal': 0.0547, 'es_minus_bootstrap': -0.00332, 'dm_p_vs_bootstrap': 0.2712, 'es_minus_bootstrap_centered': 0.00446, 'dm_p_vs_bootstrap_centered': 0.1433, 'role': 'unseen_market'}
+[p1] japan_large (heldout_market): {'energy_score': 0.8362, 'crps': 0.6186, 'pit_cov90': 0.8842, 'spread_skill_ratio': 0.9264, 'cum1d_var05_breach': 0.057, 'cum20d_var05_breach': 0.0362, 'pit_tail_lo05': 0.0551, 'pit_tail_hi95': 0.0607, 'es_minus_ewma': 0.00073, 'dm_p_vs_ewma': 0.6354, 'es_minus_ewma_cal': -0.00764, 'dm_p_vs_ewma_cal': 0.1348, 'es_minus_bootstrap': 0.00564, 'dm_p_vs_bootstrap': 0.0384, 'es_minus_bootstrap_centered': 0.01115, 'dm_p_vs_bootstrap_centered': 0.0001, 'role': 'heldout_market'}
+[p1] us_large (unseen_market): {'energy_score': 0.844, 'crps': 0.6152, 'pit_cov90': 0.885, 'spread_skill_ratio': 0.9259, 'cum1d_var05_breach': 0.0593, 'cum20d_var05_breach': 0.0434, 'pit_tail_lo05': 0.0572, 'pit_tail_hi95': 0.0578, 'es_minus_ewma': 0.00191, 'dm_p_vs_ewma': 0.1744, 'es_minus_ewma_cal': 0.00508, 'dm_p_vs_ewma_cal': 0.0028, 'es_minus_bootstrap': 0.00283, 'dm_p_vs_bootstrap': 0.3181, 'es_minus_bootstrap_centered': 0.00821, 'dm_p_vs_bootstrap_centered': 0.0028, 'role': 'unseen_market'}
+[p4] markets ['nifty50', 'us_large', 'europe_large', 'india_next50'] | train windows 8354 (~418 independent futures) | stock_emb=False
+    step 500/6000 {"es": 0.8071, "crps": 0.6017, "cum_crps": 1.9127, "select_es": 0.8219} (183s)
+    step 1000/6000 {"es": 0.8054, "crps": 0.6005, "cum_crps": 1.9034, "select_es": 0.822} (354s)
+    step 1500/6000 {"es": 0.8076, "crps": 0.6014, "cum_crps": 1.913, "select_es": 0.8218} (506s)
+    step 2000/6000 {"es": 0.8043, "crps": 0.5997, "cum_crps": 1.9006, "select_es": 0.8218} (658s)
+    step 2500/6000 {"es": 0.8087, "crps": 0.6028, "cum_crps": 1.9176, "select_es": 0.8219} (809s)
+    step 3000/6000 {"es": 0.8022, "crps": 0.598, "cum_crps": 1.8993, "select_es": 0.8221} (961s)
+    step 3500/6000 {"es": 0.8092, "crps": 0.6018, "cum_crps": 1.9207, "select_es": 0.8221} (1112s)
+    step 4000/6000 {"es": 0.8032, "crps": 0.5978, "cum_crps": 1.8958, "select_es": 0.822} (1269s)
+    step 4500/6000 {"es": 0.8066, "crps": 0.5998, "cum_crps": 1.9067, "select_es": 0.8221} (1427s)
+    step 5000/6000 {"es": 0.8045, "crps": 0.5985, "cum_crps": 1.9074, "select_es": 0.8222} (1585s)
+    step 5500/6000 {"es": 0.8029, "crps": 0.5974, "cum_crps": 1.898, "select_es": 0.8222} (1740s)
+    step 6000/6000 {"es": 0.8062, "crps": 0.599, "cum_crps": 1.9076, "select_es": 0.8224} (1892s)
+[W1130 19:43:08.798863945 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1025507328 bytes (free: 338427904, total: 6085541888).
+[p4] europe_large (trained_market_future): {'energy_score': 0.8166, 'crps': 0.6018, 'pit_cov90': 0.8985, 'spread_skill_ratio': 0.9105, 'cum1d_var05_breach': 0.0525, 'cum20d_var05_breach': 0.0549, 'pit_tail_lo05': 0.0504, 'pit_tail_hi95': 0.0511, 'es_minus_ewma': -0.0016, 'dm_p_vs_ewma': 0.0191, 'es_minus_ewma_cal': 0.00118, 'dm_p_vs_ewma_cal': 0.3714, 'es_minus_bootstrap': 0.00194, 'dm_p_vs_bootstrap': 0.1837, 'es_minus_bootstrap_centered': 0.00782, 'dm_p_vs_bootstrap_centered': 0.0, 'role': 'trained_market_future'}
+[p4] india_next50 (trained_market_future): {'energy_score': 0.7927, 'crps': 0.5748, 'pit_cov90': 0.892, 'spread_skill_ratio': 0.9007, 'cum1d_var05_breach': 0.057, 'cum20d_var05_breach': 0.0575, 'pit_tail_lo05': 0.0541, 'pit_tail_hi95': 0.0539, 'es_minus_ewma': -0.00083, 'dm_p_vs_ewma': 0.2507, 'es_minus_ewma_cal': 0.00193, 'dm_p_vs_ewma_cal': 0.1706, 'es_minus_bootstrap': -0.0056, 'dm_p_vs_bootstrap': 0.0155, 'es_minus_bootstrap_centered': 0.00218, 'dm_p_vs_bootstrap_centered': 0.3569, 'role': 'trained_market_future'}
+[p4] japan_large (heldout_market): {'energy_score': 0.8332, 'crps': 0.6183, 'pit_cov90': 0.8974, 'spread_skill_ratio': 0.8897, 'cum1d_var05_breach': 0.0478, 'cum20d_var05_breach': 0.037, 'pit_tail_lo05': 0.0488, 'pit_tail_hi95': 0.0538, 'es_minus_ewma': -0.00225, 'dm_p_vs_ewma': 0.0328, 'es_minus_ewma_cal': -0.01062, 'dm_p_vs_ewma_cal': 0.0856, 'es_minus_bootstrap': 0.00266, 'dm_p_vs_bootstrap': 0.1, 'es_minus_bootstrap_centered': 0.00817, 'dm_p_vs_bootstrap_centered': 0.0, 'role': 'heldout_market'}
+[p4] us_large (trained_market_future): {'energy_score': 0.8399, 'crps': 0.6144, 'pit_cov90': 0.8996, 'spread_skill_ratio': 0.8991, 'cum1d_var05_breach': 0.05, 'cum20d_var05_breach': 0.0432, 'pit_tail_lo05': 0.0502, 'pit_tail_hi95': 0.0502, 'es_minus_ewma': -0.00213, 'dm_p_vs_ewma': 0.0002, 'es_minus_ewma_cal': 0.00104, 'dm_p_vs_ewma_cal': 0.6231, 'es_minus_bootstrap': -0.00121, 'dm_p_vs_bootstrap': 0.4544, 'es_minus_bootstrap_centered': 0.00417, 'dm_p_vs_bootstrap_centered': 0.0064, 'role': 'trained_market_future'}
+[p2] markets ['nifty50', 'us_large'] | train windows 4154 (~208 independent futures) | stock_emb=False
+    step 500/6000 {"es": 0.8137, "crps": 0.6059, "cum_crps": 1.9185, "select_es": 0.8328} (146s)
+    step 1000/6000 {"es": 0.8114, "crps": 0.6048, "cum_crps": 1.9149, "select_es": 0.8315} (292s)
+    step 1500/6000 {"es": 0.8102, "crps": 0.6037, "cum_crps": 1.912, "select_es": 0.8309} (438s)
+    step 2000/6000 {"es": 0.8131, "crps": 0.6061, "cum_crps": 1.9191, "select_es": 0.8305} (583s)
+    step 2500/6000 {"es": 0.8116, "crps": 0.6052, "cum_crps": 1.92, "select_es": 0.8305} (729s)
+    step 3000/6000 {"es": 0.8124, "crps": 0.6055, "cum_crps": 1.9172, "select_es": 0.832} (875s)
+    step 3500/6000 {"es": 0.8069, "crps": 0.6004, "cum_crps": 1.9052, "select_es": 0.8372} (1021s)
+    step 4000/6000 {"es": 0.8069, "crps": 0.6004, "cum_crps": 1.9074, "select_es": 0.8557} (1167s)
+    step 4500/6000 {"es": 0.8062, "crps": 0.6003, "cum_crps": 1.9016, "select_es": 0.8498} (1313s)
+    step 5000/6000 {"es": 0.8054, "crps": 0.5998, "cum_crps": 1.8955, "select_es": 0.8495} (1459s)
+    step 5500/6000 {"es": 0.8035, "crps": 0.5983, "cum_crps": 1.9001, "select_es": 0.8492} (1605s)
+    step 6000/6000 {"es": 0.8041, "crps": 0.5989, "cum_crps": 1.8934, "select_es": 0.8478} (1751s)
+[W1130 20:16:40.301860365 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1025507328 bytes (free: 420216832, total: 6085541888).
+[p2] europe_large (unseen_market): {'energy_score': 0.8161, 'crps': 0.602, 'pit_cov90': 0.9012, 'spread_skill_ratio': 0.9225, 'cum1d_var05_breach': 0.0517, 'cum20d_var05_breach': 0.0516, 'pit_tail_lo05': 0.049, 'pit_tail_hi95': 0.0498, 'es_minus_ewma': -0.0021, 'dm_p_vs_ewma': 0.0176, 'es_minus_ewma_cal': 0.00068, 'dm_p_vs_ewma_cal': 0.5842, 'es_minus_bootstrap': 0.00144, 'dm_p_vs_bootstrap': 0.3181, 'es_minus_bootstrap_centered': 0.00732, 'dm_p_vs_bootstrap_centered': 0.0, 'role': 'unseen_market'}
+[p2] india_next50 (unseen_market): {'energy_score': 0.7933, 'crps': 0.575, 'pit_cov90': 0.8908, 'spread_skill_ratio': 0.8993, 'cum1d_var05_breach': 0.0583, 'cum20d_var05_breach': 0.0575, 'pit_tail_lo05': 0.0545, 'pit_tail_hi95': 0.0547, 'es_minus_ewma': -0.00025, 'dm_p_vs_ewma': 0.7521, 'es_minus_ewma_cal': 0.00251, 'dm_p_vs_ewma_cal': 0.0883, 'es_minus_bootstrap': -0.00502, 'dm_p_vs_bootstrap': 0.033, 'es_minus_bootstrap_centered': 0.00276, 'dm_p_vs_bootstrap_centered': 0.2509, 'role': 'unseen_market'}
+[p2] japan_large (heldout_market): {'energy_score': 0.8331, 'crps': 0.6186, 'pit_cov90': 0.9003, 'spread_skill_ratio': 0.9017, 'cum1d_var05_breach': 0.0475, 'cum20d_var05_breach': 0.0355, 'pit_tail_lo05': 0.0473, 'pit_tail_hi95': 0.0523, 'es_minus_ewma': -0.00237, 'dm_p_vs_ewma': 0.0414, 'es_minus_ewma_cal': -0.01074, 'dm_p_vs_ewma_cal': 0.0828, 'es_minus_bootstrap': 0.00254, 'dm_p_vs_bootstrap': 0.1618, 'es_minus_bootstrap_centered': 0.00805, 'dm_p_vs_bootstrap_centered': 0.0001, 'role': 'heldout_market'}
+[p2] us_large (trained_market_future): {'energy_score': 0.8402, 'crps': 0.6152, 'pit_cov90': 0.9017, 'spread_skill_ratio': 0.9111, 'cum1d_var05_breach': 0.0492, 'cum20d_var05_breach': 0.042, 'pit_tail_lo05': 0.0491, 'pit_tail_hi95': 0.0492, 'es_minus_ewma': -0.00184, 'dm_p_vs_ewma': 0.0171, 'es_minus_ewma_cal': 0.00132, 'dm_p_vs_ewma_cal': 0.5435, 'es_minus_bootstrap': -0.00092, 'dm_p_vs_bootstrap': 0.5176, 'es_minus_bootstrap_centered': 0.00446, 'dm_p_vs_bootstrap_centered': 0.0008, 'role': 'trained_market_future'}
+[p1_idemb] markets ['nifty50'] | train windows 2053 (~103 independent futures) | stock_emb=True
+    step 500/6000 {"es": 0.7926, "crps": 0.5914, "cum_crps": 1.898, "select_es": 0.811} (144s)
+    step 1000/6000 {"es": 0.793, "crps": 0.592, "cum_crps": 1.9013, "select_es": 0.8101} (288s)
+    step 1500/6000 {"es": 0.7899, "crps": 0.5899, "cum_crps": 1.8946, "select_es": 0.81} (433s)
+    step 2000/6000 {"es": 0.7914, "crps": 0.5909, "cum_crps": 1.8953, "select_es": 0.8104} (578s)
+    step 2500/6000 {"es": 0.7882, "crps": 0.5886, "cum_crps": 1.8833, "select_es": 0.8112} (724s)
+    step 3000/6000 {"es": 0.7876, "crps": 0.5878, "cum_crps": 1.8791, "select_es": 0.811} (870s)
+    step 3500/6000 {"es": 0.7836, "crps": 0.5851, "cum_crps": 1.8595, "select_es": 0.8111} (1017s)
+    step 4000/6000 {"es": 0.7852, "crps": 0.5859, "cum_crps": 1.853, "select_es": 0.8107} (1162s)
+    step 4500/6000 {"es": 0.7855, "crps": 0.5858, "cum_crps": 1.8417, "select_es": 0.8105} (1307s)
+    step 5000/6000 {"es": 0.7837, "crps": 0.5845, "cum_crps": 1.8374, "select_es": 0.8102} (1451s)
+    step 5500/6000 {"es": 0.7837, "crps": 0.5844, "cum_crps": 1.8332, "select_es": 0.8098} (1595s)
+    step 6000/6000 {"es": 0.7848, "crps": 0.5851, "cum_crps": 1.8352, "select_es": 0.8097} (1739s)
+[W1130 20:49:59.406248464 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1025507328 bytes (free: 420216832, total: 6085541888).
+[p1_idemb] europe_large (unseen_market): {'energy_score': 0.8185, 'crps': 0.6041, 'pit_cov90': 0.8651, 'spread_skill_ratio': 0.8862, 'cum1d_var05_breach': 0.0652, 'cum20d_var05_breach': 0.0795, 'pit_tail_lo05': 0.0659, 'pit_tail_hi95': 0.0691, 'es_minus_ewma': 0.00028, 'dm_p_vs_ewma': 0.8013, 'es_minus_ewma_cal': 0.00306, 'dm_p_vs_ewma_cal': 0.1045, 'es_minus_bootstrap': 0.00382, 'dm_p_vs_bootstrap': 0.0052, 'es_minus_bootstrap_centered': 0.0097, 'dm_p_vs_bootstrap_centered': 0.0, 'role': 'unseen_market'}
+[p1_idemb] india_next50 (unseen_market): {'energy_score': 0.7915, 'crps': 0.5771, 'pit_cov90': 0.8965, 'spread_skill_ratio': 1.0064, 'cum1d_var05_breach': 0.0557, 'cum20d_var05_breach': 0.0422, 'pit_tail_lo05': 0.0516, 'pit_tail_hi95': 0.0519, 'es_minus_ewma': -0.00201, 'dm_p_vs_ewma': 0.1574, 'es_minus_ewma_cal': 0.00075, 'dm_p_vs_ewma_cal': 0.3765, 'es_minus_bootstrap': -0.00677, 'dm_p_vs_bootstrap': 0.001, 'es_minus_bootstrap_centered': 0.001, 'dm_p_vs_bootstrap_centered': 0.6328, 'role': 'unseen_market'}
+[p1_idemb] japan_large (heldout_market): {'energy_score': 0.8381, 'crps': 0.6205, 'pit_cov90': 0.8537, 'spread_skill_ratio': 0.8206, 'cum1d_var05_breach': 0.0624, 'cum20d_var05_breach': 0.069, 'pit_tail_lo05': 0.0696, 'pit_tail_hi95': 0.0768, 'es_minus_ewma': 0.00271, 'dm_p_vs_ewma': 0.1726, 'es_minus_ewma_cal': -0.00566, 'dm_p_vs_ewma_cal': 0.4526, 'es_minus_bootstrap': 0.00762, 'dm_p_vs_bootstrap': 0.0011, 'es_minus_bootstrap_centered': 0.01313, 'dm_p_vs_bootstrap_centered': 0.0, 'role': 'heldout_market'}
+[p1_idemb] us_large (unseen_market): {'energy_score': 0.8425, 'crps': 0.617, 'pit_cov90': 0.8769, 'spread_skill_ratio': 0.9062, 'cum1d_var05_breach': 0.0568, 'cum20d_var05_breach': 0.06, 'pit_tail_lo05': 0.0604, 'pit_tail_hi95': 0.0627, 'es_minus_ewma': 0.00045, 'dm_p_vs_ewma': 0.6443, 'es_minus_ewma_cal': 0.00361, 'dm_p_vs_ewma_cal': 0.0934, 'es_minus_bootstrap': 0.00137, 'dm_p_vs_bootstrap': 0.5586, 'es_minus_bootstrap_centered': 0.00675, 'dm_p_vs_bootstrap_centered': 0.0027, 'role': 'unseen_market'}

@@ -1,0 +1,22 @@
+[data] europe_large: 50 active stocks | train 2147 | select 74 | eval 540
+[data] india_next50: 49 active stocks | train 2053 | select 71 | eval 523
+[data] japan_large: 50 active stocks | train 2051 | select 71 | eval 513
+[data] nifty50: 50 active stocks | train 2053 | select 71 | eval 521
+[data] us_large: 50 active stocks | train 2101 | select 73 | eval 530
+[p4_skew] markets ['nifty50', 'us_large', 'europe_large', 'india_next50'] | train windows 8354 (~418 independent futures) | stock_emb=False symmetric=False center=True anchor=ewma
+    step 500/6000 {"es": 0.8072, "crps": 0.6015, "cum_crps": 1.9091, "select_es": 0.7968} (93s)
+    step 1000/6000 {"es": 0.8051, "crps": 0.5992, "cum_crps": 1.8998, "select_es": 0.7969} (192s)
+    step 1500/6000 {"es": 0.8079, "crps": 0.6002, "cum_crps": 1.9056, "select_es": 0.7965} (287s)
+    step 2000/6000 {"es": 0.8044, "crps": 0.5978, "cum_crps": 1.8949, "select_es": 0.7968} (383s)
+    step 2500/6000 {"es": 0.8083, "crps": 0.6001, "cum_crps": 1.9051, "select_es": 0.7961} (479s)
+    step 3000/6000 {"es": 0.8011, "crps": 0.5951, "cum_crps": 1.8863, "select_es": 0.7959} (575s)
+    step 3500/6000 {"es": 0.8077, "crps": 0.5995, "cum_crps": 1.9012, "select_es": 0.7972} (671s)
+    step 4000/6000 {"es": 0.8007, "crps": 0.5949, "cum_crps": 1.8751, "select_es": 0.797} (765s)
+    step 4500/6000 {"es": 0.8028, "crps": 0.5962, "cum_crps": 1.88, "select_es": 0.7971} (861s)
+    step 5000/6000 {"es": 0.8004, "crps": 0.5949, "cum_crps": 1.8761, "select_es": 0.7969} (955s)
+    step 5500/6000 {"es": 0.7989, "crps": 0.5935, "cum_crps": 1.8676, "select_es": 0.797} (1048s)
+    step 6000/6000 {"es": 0.8017, "crps": 0.595, "cum_crps": 1.8694, "select_es": 0.7972} (1142s)
+[p4_skew] europe_large (trained_market_future): {'energy_score': 0.8083, 'crps': 0.6022, 'pit_cov90': 0.909, 'spread_skill_ratio': 0.9686, 'cum1d_var05_breach': 0.0518, 'cum20d_var05_breach': 0.0383, 'pit_tail_lo05': 0.045, 'pit_tail_hi95': 0.046, 'es_minus_ewma': -0.00987, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00709, 'dm_p_vs_ewma_cal': 0.0, 'es_minus_bootstrap': -0.00633, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00045, 'dm_p_vs_bootstrap_centered': 0.6361, 'role': 'trained_market_future'}
+[p4_skew] india_next50 (trained_market_future): {'energy_score': 0.7879, 'crps': 0.5727, 'pit_cov90': 0.8883, 'spread_skill_ratio': 0.8975, 'cum1d_var05_breach': 0.0632, 'cum20d_var05_breach': 0.0507, 'pit_tail_lo05': 0.0548, 'pit_tail_hi95': 0.0569, 'es_minus_ewma': -0.00565, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00288, 'dm_p_vs_ewma_cal': 0.2061, 'es_minus_bootstrap': -0.01041, 'dm_p_vs_bootstrap': 0.0001, 'es_minus_bootstrap_centered': -0.00263, 'dm_p_vs_bootstrap_centered': 0.3374, 'role': 'trained_market_future'}
+[p4_skew] japan_large (heldout_market): {'energy_score': 0.8268, 'crps': 0.6168, 'pit_cov90': 0.8976, 'spread_skill_ratio': 0.9051, 'cum1d_var05_breach': 0.0497, 'cum20d_var05_breach': 0.0283, 'pit_tail_lo05': 0.0465, 'pit_tail_hi95': 0.0559, 'es_minus_ewma': -0.00867, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.01704, 'dm_p_vs_ewma_cal': 0.0064, 'es_minus_bootstrap': -0.00376, 'dm_p_vs_bootstrap': 0.0244, 'es_minus_bootstrap_centered': 0.00175, 'dm_p_vs_bootstrap_centered': 0.332, 'role': 'heldout_market'}
+[p4_skew] us_large (trained_market_future): {'energy_score': 0.8344, 'crps': 0.6136, 'pit_cov90': 0.9009, 'spread_skill_ratio': 0.9203, 'cum1d_var05_breach': 0.0507, 'cum20d_var05_breach': 0.0326, 'pit_tail_lo05': 0.0461, 'pit_tail_hi95': 0.053, 'es_minus_ewma': -0.00769, 'dm_p_vs_ewma': 0.0, 'es_minus_ewma_cal': -0.00452, 'dm_p_vs_ewma_cal': 0.0778, 'es_minus_bootstrap': -0.00677, 'dm_p_vs_bootstrap': 0.0, 'es_minus_bootstrap_centered': -0.00139, 'dm_p_vs_bootstrap_centered': 0.2135, 'role': 'trained_market_future'}

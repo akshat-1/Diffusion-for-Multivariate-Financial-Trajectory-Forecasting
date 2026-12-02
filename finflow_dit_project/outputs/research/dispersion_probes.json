@@ -1,0 +1,128 @@
+{
+  "P1": {
+    "train_windows": 1852,
+    "horizon": 20,
+    "independent_futures_approx": 92.6,
+    "coords_per_future": 1000,
+    "knn_k": 23,
+    "knn_frac_within_H_days": 0.689078786740539,
+    "knn_frac_within_5_days": 0.3993802234951639,
+    "knn_mean_shared_target_fraction": 0.49926636303878297,
+    "dit_params": 2583040,
+    "knn_neighborhood_target_var": 1.2170732994124573,
+    "random_group_target_var": 1.246725231071688
+  },
+  "exp_a": {
+    "val": {
+      "var_traj": [
+        1.0004,
+        0.8797,
+        0.7745,
+        0.6844,
+        0.6083,
+        0.5464,
+        0.4987,
+        0.4645,
+        0.4436,
+        0.4356,
+        0.4408,
+        0.4591,
+        0.4901,
+        0.5343,
+        0.5914,
+        0.6616,
+        0.745
+      ],
+      "final_cond_var": 0.7450141348677642,
+      "pooled_target_second_moment": 1.2486655712127686,
+      "nn_train_dist_generated": 0.9672261303911607,
+      "nn_train_dist_real": 1.1693267777562142,
+      "dist_to_own_target": 1.4050346612930298,
+      "dist_to_other_target": 1.4058387279510498
+    },
+    "train": {
+      "var_traj": [
+        1.0003,
+        0.8799,
+        0.7765,
+        0.6901,
+        0.6191,
+        0.5636,
+        0.5235,
+        0.4981,
+        0.4871,
+        0.4902,
+        0.5076,
+        0.5393,
+        0.5849,
+        0.6448,
+        0.7188,
+        0.8071,
+        0.9101
+      ],
+      "final_cond_var": 0.9101096534797442,
+      "pooled_target_second_moment": 1.3621309995651245,
+      "nn_train_dist_generated": 1.0448126503576836,
+      "nn_train_dist_real": 1.1990438317259153,
+      "dist_to_own_target": 1.43498957157135,
+      "dist_to_other_target": 1.4898725748062134
+    }
+  },
+  "stage2": {
+    "val": {
+      "var_traj": [
+        1.2678,
+        1.1143,
+        0.9802,
+        0.8636,
+        0.7639,
+        0.681,
+        0.6154,
+        0.5656,
+        0.5325,
+        0.5158,
+        0.5148,
+        0.5305,
+        0.5617,
+        0.6093,
+        0.6725,
+        0.7507,
+        0.8442
+      ],
+      "final_cond_var": 0.8442424686291408,
+      "pooled_target_second_moment": 1.2486655712127686,
+      "nn_train_dist_generated": 1.0172821157922347,
+      "nn_train_dist_real": 1.1693267777562142,
+      "dist_to_own_target": 1.4433197975158691,
+      "dist_to_other_target": 1.4446964263916016,
+      "prior_mean_sigma2": 1.2614732086658478
+    },
+    "train": {
+      "var_traj": [
+        1.1839,
+        1.0407,
+        0.917,
+        0.8117,
+        0.7235,
+        0.6522,
+        0.5982,
+        0.5597,
+        0.5377,
+        0.5317,
+        0.5412,
+        0.5671,
+        0.6084,
+        0.6657,
+        0.7388,
+        0.8269,
+        0.9308
+      ],
+      "final_cond_var": 0.9308378539206864,
+      "pooled_target_second_moment": 1.3621309995651245,
+      "nn_train_dist_generated": 1.0594812906036775,
+      "nn_train_dist_real": 1.1990438317259153,
+      "dist_to_own_target": 1.4367716312408447,
+      "dist_to_other_target": 1.5006601810455322
+    }
+  }
+}

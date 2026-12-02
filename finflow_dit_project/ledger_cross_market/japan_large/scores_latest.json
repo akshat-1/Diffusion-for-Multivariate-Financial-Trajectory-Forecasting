@@ -1,0 +1,46 @@
+[
+  {
+    "model_id": "scoregen_anchor_real-edb168708139",
+    "origin_date": "2026-11-30",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  },
+  {
+    "model_id": "scoregen_mm_p4_skew-6bd11b9c4d13",
+    "origin_date": "2026-11-30",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  },
+  {
+    "model_id": "scoregen_noanchor_real-fbd0718feaf6",
+    "origin_date": "2026-11-30",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  },
+  {
+    "model_id": "stage2-06c13a42eb03",
+    "origin_date": "2026-11-30",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  }
+]

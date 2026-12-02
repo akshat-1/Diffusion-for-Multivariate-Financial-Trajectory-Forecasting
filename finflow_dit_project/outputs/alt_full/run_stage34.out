@@ -1,0 +1,38 @@
+[setup] device=cuda | train windows=1852 | val windows=427 | assets=50
+[Stage 3 independent | Epoch 001/10] CFM 1.58397 | Disp(pi) 2.4793 vs Indep 2.4793
+[Stage 3 independent | Epoch 002/10] CFM 1.61145 | Disp(pi) 2.5435 vs Indep 2.5435
+[Stage 3 independent | Epoch 003/10] CFM 1.55908 | Disp(pi) 2.4208 vs Indep 2.4208
+[Stage 3 independent | Epoch 004/10] CFM 1.60836 | Disp(pi) 2.5196 vs Indep 2.5196
+[Stage 3 independent | Epoch 005/10] CFM 1.59519 | Disp(pi) 2.5235 vs Indep 2.5235
+[Stage 3 independent | Epoch 006/10] CFM 1.58289 | Disp(pi) 2.5325 vs Indep 2.5325
+[Stage 3 independent | Epoch 007/10] CFM 1.64497 | Disp(pi) 2.6961 vs Indep 2.6961
+[Stage 3 independent | Epoch 008/10] CFM 1.58909 | Disp(pi) 2.4460 vs Indep 2.4460
+[Stage 3 independent | Epoch 009/10] CFM 1.57867 | Disp(pi) 2.5393 vs Indep 2.5393
+[Stage 3 independent | Epoch 010/10] CFM 1.53232 | Disp(pi) 2.3686 vs Indep 2.3686
+[Stage 3 independent | val] ES 0.7960 | VS 0.2228 | CRPS 0.5821 | Cov90 0.7780 | LW 0.0859 | Straight 0.4209 | ValStraight(K=8) 0.4307
+[Stage 3          ot | Epoch 001/10] CFM 1.56166 | Disp(pi) 2.4512 vs Indep 2.4749 | OffDiag 0.549 | Fallback 0.328
+[Stage 3          ot | Epoch 002/10] CFM 1.60465 | Disp(pi) 2.5285 vs Indep 2.5394 | OffDiag 0.588 | Fallback 0.276
+[Stage 3          ot | Epoch 003/10] CFM 1.54903 | Disp(pi) 2.4123 vs Indep 2.4246 | OffDiag 0.436 | Fallback 0.466
+[Stage 3          ot | Epoch 004/10] CFM 1.60261 | Disp(pi) 2.5038 vs Indep 2.5209 | OffDiag 0.523 | Fallback 0.379
+[Stage 3          ot | Epoch 005/10] CFM 1.59588 | Disp(pi) 2.5068 vs Indep 2.5251 | OffDiag 0.498 | Fallback 0.397
+[Stage 3          ot | Epoch 006/10] CFM 1.59060 | Disp(pi) 2.5179 vs Indep 2.5308 | OffDiag 0.619 | Fallback 0.259
+[Stage 3          ot | Epoch 007/10] CFM 1.63443 | Disp(pi) 2.6710 vs Indep 2.6884 | OffDiag 0.552 | Fallback 0.328
+[Stage 3          ot | Epoch 008/10] CFM 1.56965 | Disp(pi) 2.4288 vs Indep 2.4435 | OffDiag 0.534 | Fallback 0.345
+[Stage 3          ot | Epoch 009/10] CFM 1.56649 | Disp(pi) 2.5245 vs Indep 2.5345 | OffDiag 0.523 | Fallback 0.362
+[Stage 3          ot | Epoch 010/10] CFM 1.53029 | Disp(pi) 2.3513 vs Indep 2.3672 | OffDiag 0.524 | Fallback 0.345
+[Stage 3 ot | val] ES 0.7958 | VS 0.2229 | CRPS 0.5818 | Cov90 0.7767 | LW 0.0856 | Straight 0.4171 | ValStraight(K=8) 0.4263
+[setup] device=cuda | train windows=1852 | val windows=427 | assets=50
+[Stage 4 | Epoch 000] ValStraight(K=8) 0.43467
+[Stage 4 | Epoch 001/6] ValStraight 0.37803 | ValNLL 1.5555 | KL 0.0046 beta 0.987 | lam_s 2.509e-02 | GradRatio 0.722 | Clip 4.3%
+[Stage 4 | Epoch 002/6] ValStraight 0.35630 | ValNLL 1.5552 | KL 0.0062 beta 0.976 | lam_s 2.509e-02 | GradRatio 0.667 | Clip 4.3%
+[Stage 4 | Epoch 003/6] ValStraight 0.36175 | ValNLL 1.5604 | KL 0.0073 beta 0.965 | lam_s 2.509e-02 | GradRatio 0.585 | Clip 5.4%
+[Stage 4 | Epoch 004/6] ValStraight 0.36665 | ValNLL 1.5591 | KL 0.0089 beta 0.955 | lam_s 2.509e-02 | GradRatio 0.968 | Clip 3.2%
+[Stage 4 | Epoch 005/6] ValStraight 0.37290 | ValNLL 1.5564 | KL 0.0071 beta 0.944 | lam_s 2.509e-02 | GradRatio 0.791 | Clip 3.2%
+[Stage 4 | Epoch 006/6] ValStraight 0.36412 | ValNLL 1.5562 | KL 0.0075 beta 0.933 | lam_s 2.509e-02 | GradRatio 1.246 | Clip 4.3%
+[Stage 4 RLOO var |     independent M= 20] tr(Var)=7.9783e-01 rel=0.667 | 0.84s/estimate
+[Stage 4 RLOO var |     independent M= 64] tr(Var)=2.2752e-01 rel=0.212 | 2.60s/estimate
+[Stage 4 RLOO var |     independent M=128] tr(Var)=1.0977e-01 rel=0.095 | 5.20s/estimate
+[Stage 4 RLOO var | antithetic_pair M= 20] tr(Var)=1.0868e+00 rel=1.177 | 0.84s/estimate
+[Stage 4 RLOO var | antithetic_pair M= 64] tr(Var)=2.7784e-01 rel=0.217 | 2.61s/estimate
+[Stage 4 RLOO var | antithetic_pair M=128] tr(Var)=1.4881e-01 rel=0.132 | 5.24s/estimate
+[Stage 4 | exit gate] {'straightness_dropped': True, 'spearman_min_pairwise_gt_0.85': True, 'clip_rate_lt_10pct': True, 'mean_clip_rate': 0.04121863799283154}

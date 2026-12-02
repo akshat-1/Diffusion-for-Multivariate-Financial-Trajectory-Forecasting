@@ -1,0 +1,9 @@
+[node gpu019] start Tue Dec  1 13:01:52 IST 2026
+index, name, memory.total [MiB]
+0, Tesla V100-PCIE-32GB, 32768 MiB
+1, Tesla V100-PCIE-32GB, 32768 MiB
+[node gpu019] gpu 0 -> r2_syn_sym_20k_M16_lr2e-4
+[node gpu019] gpu 1 -> r2_mm_p4_M16_large
+[node gpu019] r2_mm_p4_M16_large exit 0 Tue Dec  1 16:42:24 IST 2026
+[node gpu019] r2_syn_sym_20k_M16_lr2e-4 exit 0 Tue Dec  1 19:43:49 IST 2026
+[node gpu019] done Tue Dec  1 19:43:49 IST 2026

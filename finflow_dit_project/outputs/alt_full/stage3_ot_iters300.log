@@ -1,0 +1,12 @@
+[setup] device=cuda | train windows=1852 | val windows=427 | assets=50
+[Stage 3          ot | Epoch 001/10] CFM 1.56286 | Disp(pi) 2.4593 vs Indep 2.4790 | OffDiag 0.739 | Fallback 0.069
+[Stage 3          ot | Epoch 002/10] CFM 1.58493 | Disp(pi) 2.5222 vs Indep 2.5387 | OffDiag 0.764 | Fallback 0.034
+[Stage 3          ot | Epoch 003/10] CFM 1.53795 | Disp(pi) 2.4069 vs Indep 2.4279 | OffDiag 0.663 | Fallback 0.172
+[Stage 3          ot | Epoch 004/10] CFM 1.61119 | Disp(pi) 2.4958 vs Indep 2.5151 | OffDiag 0.735 | Fallback 0.103
+[Stage 3          ot | Epoch 005/10] CFM 1.60868 | Disp(pi) 2.5114 vs Indep 2.5283 | OffDiag 0.707 | Fallback 0.121
+[Stage 3          ot | Epoch 006/10] CFM 1.59122 | Disp(pi) 2.5148 vs Indep 2.5331 | OffDiag 0.725 | Fallback 0.121
+[Stage 3          ot | Epoch 007/10] CFM 1.63261 | Disp(pi) 2.6676 vs Indep 2.6943 | OffDiag 0.719 | Fallback 0.121
+[Stage 3          ot | Epoch 008/10] CFM 1.57143 | Disp(pi) 2.4249 vs Indep 2.4422 | OffDiag 0.740 | Fallback 0.086
+[Stage 3          ot | Epoch 009/10] CFM 1.56807 | Disp(pi) 2.5175 vs Indep 2.5383 | OffDiag 0.683 | Fallback 0.138
+[Stage 3          ot | Epoch 010/10] CFM 1.51634 | Disp(pi) 2.3452 vs Indep 2.3658 | OffDiag 0.734 | Fallback 0.103
+[Stage 3 ot | val] ES 0.7958 | VS 0.2232 | CRPS 0.5819 | Cov90 0.7765 | LW 0.0859 | Straight 0.4141 | ValStraight(K=8) 0.4247

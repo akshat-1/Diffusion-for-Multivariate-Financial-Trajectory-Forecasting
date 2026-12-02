@@ -1,0 +1,15 @@
+[setup] val=427 train_sub=427 M=64 | stage1 encoder == stage2 encoder: True
+[s2_ema_ode          ] ES 0.7962 CRPS 0.5817 | PITcov90 0.864 qcov90@M 0.837 @32 0.818 | SSR 0.858 | VaR05 1d 0.063 20d 0.113 | tails 0.067/0.069 | 405s
+[s2_raw_ode          ] ES 0.7969 CRPS 0.5824 | PITcov90 0.865 qcov90@M 0.838 @32 0.819 | SSR 0.862 | VaR05 1d 0.063 20d 0.110 | tails 0.065/0.070 | 355s
+[s2_ema_ode_TRAIN    ] ES 0.7654 CRPS 0.5696 | PITcov90 0.872 qcov90@M 0.844 @32 0.822 | SSR 0.899 | VaR05 1d 0.067 20d 0.014 | tails 0.066/0.062 | 432s
+[s2_prior_only       ] ES 0.7815 CRPS 0.5781 | PITcov90 0.918 qcov90@M 0.902 @32 0.887 | SSR 1.008 | VaR05 1d 0.034 20d 0.028 | tails 0.034/0.047 | 1s
+[exp_a_ode           ] ES 0.7950 CRPS 0.5784 | PITcov90 0.855 qcov90@M 0.825 @32 0.804 | SSR 0.804 | VaR05 1d 0.069 20d 0.116 | tails 0.073/0.072 | 424s
+[exp_g_ode           ] ES 0.7966 CRPS 0.5823 | PITcov90 0.863 qcov90@M 0.836 @32 0.817 | SSR 0.857 | VaR05 1d 0.061 20d 0.110 | tails 0.067/0.071 | 434s
+[s2_ema_sde_c1       ] ES 0.7973 CRPS 0.5825 | PITcov90 0.866 qcov90@M 0.839 @32 0.820 | SSR 0.869 | VaR05 1d 0.061 20d 0.115 | tails 0.065/0.069 | 1245s
+[baseline_ewma       ] ES 0.7817 CRPS 0.5701 | PITcov90 0.896 qcov90@M 0.876 @32 0.859 | SSR 0.894 | VaR05 1d 0.041 20d 0.027 | tails 0.043/0.061 | 3s
+[baseline_bootstrap  ] ES 0.7859 CRPS 0.5809 | PITcov90 0.917 qcov90@M 0.895 @32 0.876 | SSR 1.236 | VaR05 1d 0.037 20d 0.030 | tails 0.038/0.045 | 1s
+[step2 s2_ema_ode      ] k 1.045..1.139 | ES 0.8395->0.8336 | CRPS 0.6087->0.6073 | PITcov90 0.852->0.879 | VaR05 20d 0.078->0.063
+[step2 exp_a_ode       ] k 1.119..1.228 | ES 0.8379->0.8274 | CRPS 0.6052->0.6025 | PITcov90 0.850->0.896 | VaR05 20d 0.071->0.049
+[step2 exp_g_ode       ] k 1.054..1.137 | ES 0.8405->0.8346 | CRPS 0.6095->0.6080 | PITcov90 0.850->0.876 | VaR05 20d 0.081->0.065
+[step2 s2_ema_sde_c1   ] k 1.026..1.122 | ES 0.8404->0.8354 | CRPS 0.6093->0.6080 | PITcov90 0.853->0.876 | VaR05 20d 0.082->0.069
+[step2 baseline_ewma   ] k 1.057..1.085 | ES 0.8234->0.8204 | CRPS 0.5950->0.5972 | PITcov90 0.893->0.911 | VaR05 20d 0.018->0.015

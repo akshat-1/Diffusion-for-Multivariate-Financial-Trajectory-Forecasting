@@ -1,0 +1,43 @@
+{
+  "config": {
+    "es_anchor": {
+      "config": "configs/stage1_stage2.json",
+      "data": "synthetic",
+      "arms": "es_anchor",
+      "train_days": 20000,
+      "test_days": 2400,
+      "n_eval": 400,
+      "steps": 40000,
+      "batch": 16,
+      "M": 16,
+      "M_eval": 64,
+      "lr": 0.0006,
+      "ema": 0.995,
+      "lam_crps": 1.0,
+      "lam_cum": 0.5,
+      "log_every": 2000,
+      "symmetric": true,
+      "out": "outputs/cluster/syn_sym_20k_M16_lr6e-4"
+    }
+  },
+  "ewma": {
+    "energy_score": 0.7384,
+    "crps": 0.575,
+    "pit_cov90": 0.887,
+    "spread_skill_ratio": 0.9258,
+    "cum1d_var05_breach": 0.0578,
+    "cum20d_var05_breach": 0.0556,
+    "pit_tail_lo05": 0.0548,
+    "pit_tail_hi95": 0.0582
+  },
+  "oracle": {
+    "energy_score": 0.7356,
+    "crps": 0.5705,
+    "pit_cov90": 0.893,
+    "spread_skill_ratio": 0.9882,
+    "cum1d_var05_breach": 0.0542,
+    "cum20d_var05_breach": 0.0547,
+    "pit_tail_lo05": 0.0534,
+    "pit_tail_hi95": 0.0536
+  }
+}

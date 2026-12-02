@@ -1,0 +1,33 @@
+/home/akshat/Documents/Diffusion-for-Multivariate-Financial-Trajectory-Forecasting/finflow_dit_project/scripts/train_lowrank_prior.py:139: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  losses.append(float(loss))
+[rank 2 | ep 01] train NLL 1.4687 | val NLL (EMA) 1.5270 | best 1.5270@1
+[rank 2 | ep 05] train NLL 1.4221 | val NLL (EMA) 1.4910 | best 1.4910@5
+[rank 2 | ep 10] train NLL 1.4078 | val NLL (EMA) 1.4794 | best 1.4794@10
+[rank 2 | ep 15] train NLL 1.4032 | val NLL (EMA) 1.4758 | best 1.4758@15
+[rank 2 | ep 20] train NLL 1.4009 | val NLL (EMA) 1.4741 | best 1.4741@20
+[rank 2 | ep 25] train NLL 1.3996 | val NLL (EMA) 1.4733 | best 1.4733@25
+[rank 2 | ep 30] train NLL 1.3990 | val NLL (EMA) 1.4728 | best 1.4728@30
+[rank 2 | ep 35] train NLL 1.3986 | val NLL (EMA) 1.4726 | best 1.4726@35
+[rank 2 | ep 40] train NLL 1.3986 | val NLL (EMA) 1.4724 | best 1.4724@40
+[rank 2] val NLL 1.5559 -> 1.4724 (ep 40) | ES 0.7847 CRPS 0.5854 | PITcov90 0.934 SSR 1.108 | VaR05 20d 0.021 | LW 0.1162 (diag 0.2220, ES 0.7815) | train ES 0.7899
+[rank 4 | ep 01] train NLL 1.4574 | val NLL (EMA) 1.5100 | best 1.5100@1
+[rank 4 | ep 05] train NLL 1.4167 | val NLL (EMA) 1.4826 | best 1.4826@5
+[rank 4 | ep 10] train NLL 1.4053 | val NLL (EMA) 1.4754 | best 1.4754@10
+[rank 4 | ep 15] train NLL 1.4008 | val NLL (EMA) 1.4728 | best 1.4728@15
+[rank 4 | ep 20] train NLL 1.3983 | val NLL (EMA) 1.4716 | best 1.4716@20
+[rank 4 | ep 25] train NLL 1.3970 | val NLL (EMA) 1.4708 | best 1.4708@25
+[rank 4 | ep 30] train NLL 1.3962 | val NLL (EMA) 1.4704 | best 1.4704@30
+[rank 4 | ep 35] train NLL 1.3960 | val NLL (EMA) 1.4701 | best 1.4701@35
+[rank 4 | ep 40] train NLL 1.3957 | val NLL (EMA) 1.4700 | best 1.4700@40
+[rank 4] val NLL 1.5559 -> 1.4700 (ep 40) | ES 0.7853 CRPS 0.5862 | PITcov90 0.936 SSR 1.116 | VaR05 20d 0.021 | LW 0.1123 (diag 0.2220, ES 0.7815) | train ES 0.7900
+[rank 8 | ep 01] train NLL 1.4547 | val NLL (EMA) 1.5021 | best 1.5021@1
+[rank 8 | ep 05] train NLL 1.4168 | val NLL (EMA) 1.4797 | best 1.4797@5
+[rank 8 | ep 10] train NLL 1.4041 | val NLL (EMA) 1.4732 | best 1.4732@10
+[rank 8 | ep 15] train NLL 1.3988 | val NLL (EMA) 1.4705 | best 1.4705@15
+[rank 8 | ep 20] train NLL 1.3960 | val NLL (EMA) 1.4692 | best 1.4692@20
+[rank 8 | ep 25] train NLL 1.3945 | val NLL (EMA) 1.4684 | best 1.4684@25
+[rank 8 | ep 30] train NLL 1.3936 | val NLL (EMA) 1.4680 | best 1.4680@30
+[rank 8 | ep 35] train NLL 1.3932 | val NLL (EMA) 1.4677 | best 1.4677@35
+[rank 8 | ep 40] train NLL 1.3932 | val NLL (EMA) 1.4676 | best 1.4676@40
+[rank 8] val NLL 1.5559 -> 1.4676 (ep 40) | ES 0.7859 CRPS 0.5869 | PITcov90 0.937 SSR 1.124 | VaR05 20d 0.020 | LW 0.1094 (diag 0.2220, ES 0.7815) | train ES 0.7900

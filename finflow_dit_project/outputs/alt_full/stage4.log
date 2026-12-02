@@ -1,0 +1,15 @@
+[setup] device=cuda | train windows=1852 | val windows=427 | assets=50
+[Stage 4 | Epoch 000] ValStraight(K=8) 0.43467
+[Stage 4 | Epoch 001/6] ValStraight 0.37803 | ValNLL 1.5555 | KL 0.0046 beta 0.987 | lam_s 2.509e-02 | GradRatio 0.722 | Clip 4.3%
+[Stage 4 | Epoch 002/6] ValStraight 0.35630 | ValNLL 1.5552 | KL 0.0062 beta 0.976 | lam_s 2.509e-02 | GradRatio 0.667 | Clip 4.3%
+[Stage 4 | Epoch 003/6] ValStraight 0.36175 | ValNLL 1.5604 | KL 0.0073 beta 0.965 | lam_s 2.509e-02 | GradRatio 0.585 | Clip 5.4%
+[Stage 4 | Epoch 004/6] ValStraight 0.36665 | ValNLL 1.5591 | KL 0.0089 beta 0.955 | lam_s 2.509e-02 | GradRatio 0.968 | Clip 3.2%
+[Stage 4 | Epoch 005/6] ValStraight 0.37290 | ValNLL 1.5564 | KL 0.0071 beta 0.944 | lam_s 2.509e-02 | GradRatio 0.791 | Clip 3.2%
+[Stage 4 | Epoch 006/6] ValStraight 0.36412 | ValNLL 1.5562 | KL 0.0075 beta 0.933 | lam_s 2.509e-02 | GradRatio 1.246 | Clip 4.3%
+[Stage 4 RLOO var |     independent M= 20] tr(Var)=7.9783e-01 rel=0.667 | 0.84s/estimate
+[Stage 4 RLOO var |     independent M= 64] tr(Var)=2.2752e-01 rel=0.212 | 2.60s/estimate
+[Stage 4 RLOO var |     independent M=128] tr(Var)=1.0977e-01 rel=0.095 | 5.20s/estimate
+[Stage 4 RLOO var | antithetic_pair M= 20] tr(Var)=1.0868e+00 rel=1.177 | 0.84s/estimate
+[Stage 4 RLOO var | antithetic_pair M= 64] tr(Var)=2.7784e-01 rel=0.217 | 2.61s/estimate
+[Stage 4 RLOO var | antithetic_pair M=128] tr(Var)=1.4881e-01 rel=0.132 | 5.24s/estimate
+[Stage 4 | exit gate] {'straightness_dropped': True, 'spearman_min_pairwise_gt_0.85': True, 'clip_rate_lt_10pct': True, 'mean_clip_rate': 0.04121863799283154}

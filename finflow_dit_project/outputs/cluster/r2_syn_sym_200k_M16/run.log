@@ -1,0 +1,15 @@
+[data] synthetic: train origins 199669, eval origins 400
+[data] EWMA/LW factors in 432s
+[baselines] {'ewma': {'energy_score': 0.7384, 'crps': 0.575, 'pit_cov90': 0.887, 'spread_skill_ratio': 0.9258, 'cum1d_var05_breach': 0.0578, 'cum20d_var05_breach': 0.0556, 'pit_tail_lo05': 0.0548, 'pit_tail_hi95': 0.0582}, 'oracle': {'energy_score': 0.7356, 'crps': 0.5705, 'pit_cov90': 0.893, 'spread_skill_ratio': 0.9882, 'cum1d_var05_breach': 0.0542, 'cum20d_var05_breach': 0.0547, 'pit_tail_lo05': 0.0534, 'pit_tail_hi95': 0.0536}}
+[es_anchor] training (20000 steps)
+    step 2000/20000 {"es": 0.7861, "crps": 0.6104, "cum_crps": 1.8875} (2374s)
+    step 4000/20000 {"es": 0.786, "crps": 0.6103, "cum_crps": 1.8949} (4748s)
+    step 6000/20000 {"es": 0.7794, "crps": 0.605, "cum_crps": 1.8761} (7122s)
+    step 8000/20000 {"es": 0.7831, "crps": 0.6078, "cum_crps": 1.8819} (9495s)
+    step 10000/20000 {"es": 0.7829, "crps": 0.607, "cum_crps": 1.8836} (11869s)
+    step 12000/20000 {"es": 0.783, "crps": 0.6068, "cum_crps": 1.8758} (14243s)
+    step 14000/20000 {"es": 0.7859, "crps": 0.609, "cum_crps": 1.8832} (16618s)
+    step 16000/20000 {"es": 0.783, "crps": 0.6068, "cum_crps": 1.8813} (18991s)
+    step 18000/20000 {"es": 0.783, "crps": 0.6071, "cum_crps": 1.8788} (21365s)
+    step 20000/20000 {"es": 0.7819, "crps": 0.6065, "cum_crps": 1.8811} (23739s)
+[es_anchor] EVAL {'energy_score': 0.7377, 'crps': 0.5742, 'pit_cov90': 0.8743, 'spread_skill_ratio': 0.9094, 'cum1d_var05_breach': 0.0608, 'cum20d_var05_breach': 0.0598, 'pit_tail_lo05': 0.0612, 'pit_tail_hi95': 0.0645}

@@ -1,0 +1,52 @@
+[Stage 2 Prior (local) | Epoch 001/25] NLL: 1.56534 | Dist: 0.28500 | kNN CosSim: 0.8408 | AllPairs: 0.0119 | LR: 5.00e-04
+[Stage 2 Prior (local) | Epoch 002/25] NLL: 1.56206 | Dist: 0.29417 | kNN CosSim: 0.8416 | AllPairs: 0.0115 | LR: 4.98e-04
+[Stage 2 Prior (local) | Epoch 003/25] NLL: 1.55889 | Dist: 0.29110 | kNN CosSim: 0.8416 | AllPairs: 0.0115 | LR: 4.92e-04
+[Stage 2 Prior (local) | Epoch 004/25] NLL: 1.55161 | Dist: 0.29012 | kNN CosSim: 0.8416 | AllPairs: 0.0115 | LR: 4.83e-04
+[Stage 2 Prior (local) | Epoch 005/25] NLL: 1.55395 | Dist: 0.29097 | kNN CosSim: 0.8408 | AllPairs: 0.0120 | LR: 4.70e-04
+[Stage 2 Prior (local) | Epoch 006/25] NLL: 1.54407 | Dist: 0.29281 | kNN CosSim: 0.8410 | AllPairs: 0.0132 | LR: 4.53e-04
+[Stage 2 Prior (local) | Epoch 007/25] NLL: 1.54037 | Dist: 0.28411 | kNN CosSim: 0.8408 | AllPairs: 0.0131 | LR: 4.34e-04
+[Stage 2 Prior (local) | Epoch 008/25] NLL: 1.52904 | Dist: 0.27896 | kNN CosSim: 0.8408 | AllPairs: 0.0131 | LR: 4.11e-04
+[Stage 2 Prior (local) | Epoch 009/25] NLL: 1.53196 | Dist: 0.28630 | kNN CosSim: 0.8408 | AllPairs: 0.0120 | LR: 3.86e-04
+[Stage 2 Prior (local) | Epoch 010/25] NLL: 1.52264 | Dist: 0.28106 | kNN CosSim: 0.8408 | AllPairs: 0.0120 | LR: 3.59e-04
+[Stage 2 Prior (local) | Epoch 011/25] NLL: 1.52066 | Dist: 0.29248 | kNN CosSim: 0.8410 | AllPairs: 0.0132 | LR: 3.31e-04
+[Stage 2 Prior (local) | Epoch 012/25] NLL: 1.51665 | Dist: 0.27822 | kNN CosSim: 0.8408 | AllPairs: 0.0131 | LR: 3.01e-04
+[Stage 2 Prior (local) | Epoch 013/25] NLL: 1.51321 | Dist: 0.27875 | kNN CosSim: 0.8408 | AllPairs: 0.0119 | LR: 2.70e-04
+[Stage 2 Prior (local) | Epoch 014/25] NLL: 1.50952 | Dist: 0.28453 | kNN CosSim: 0.8408 | AllPairs: 0.0120 | LR: 2.40e-04
+[Stage 2 Prior (local) | Epoch 015/25] NLL: 1.50562 | Dist: 0.27891 | kNN CosSim: 0.8408 | AllPairs: 0.0119 | LR: 2.09e-04
+[Stage 2 Prior (local) | Epoch 016/25] NLL: 1.49983 | Dist: 0.27170 | kNN CosSim: 0.8408 | AllPairs: 0.0119 | LR: 1.79e-04
+[Stage 2 Prior (local) | Epoch 017/25] NLL: 1.49936 | Dist: 0.27723 | kNN CosSim: 0.8408 | AllPairs: 0.0131 | LR: 1.51e-04
+[Stage 2 Prior (local) | Epoch 018/25] NLL: 1.50153 | Dist: 0.28297 | kNN CosSim: 0.8416 | AllPairs: 0.0115 | LR: 1.24e-04
+[Stage 2 Prior (local) | Epoch 019/25] NLL: 1.49357 | Dist: 0.27197 | kNN CosSim: 0.8408 | AllPairs: 0.0131 | LR: 9.88e-05
+[Stage 2 Prior (local) | Epoch 020/25] NLL: 1.49533 | Dist: 0.27864 | kNN CosSim: 0.8416 | AllPairs: 0.0115 | LR: 7.64e-05
+[Stage 2 Prior (local) | Epoch 021/25] NLL: 1.49490 | Dist: 0.28522 | kNN CosSim: 0.8408 | AllPairs: 0.0120 | LR: 5.68e-05
+[Stage 2 Prior (local) | Epoch 022/25] NLL: 1.49082 | Dist: 0.27318 | kNN CosSim: 0.8408 | AllPairs: 0.0131 | LR: 4.03e-05
+[Stage 2 Prior (local) | Epoch 023/25] NLL: 1.49614 | Dist: 0.29069 | kNN CosSim: 0.8410 | AllPairs: 0.0132 | LR: 2.72e-05
+[Stage 2 Prior (local) | Epoch 024/25] NLL: 1.49238 | Dist: 0.28095 | kNN CosSim: 0.8408 | AllPairs: 0.0120 | LR: 1.77e-05
+[Stage 2 Prior (local) | Epoch 025/25] NLL: 1.49215 | Dist: 0.27818 | kNN CosSim: 0.8416 | AllPairs: 0.0115 | LR: 1.19e-05
+[Experiment R | 0 ODE NFE] EnergyScore=0.78133 | VS=0.22507
+[Stage 2 Static-Prior CFM | Epoch 001/25] CFM Loss: 1.64486 | LR: 2.00e-04
+[Stage 2 Static-Prior CFM | Epoch 002/25] CFM Loss: 1.63361 | LR: 1.99e-04
+[Stage 2 Static-Prior CFM | Epoch 003/25] CFM Loss: 1.62926 | LR: 1.97e-04
+[Stage 2 Static-Prior CFM | Epoch 004/25] CFM Loss: 1.62496 | LR: 1.93e-04
+[Stage 2 Static-Prior CFM | Epoch 005/25] CFM Loss: 1.61324 | LR: 1.88e-04
+[Stage 2 Static-Prior CFM | Epoch 006/25] CFM Loss: 1.61291 | LR: 1.82e-04
+[Stage 2 Static-Prior CFM | Epoch 007/25] CFM Loss: 1.60561 | LR: 1.74e-04
+[Stage 2 Static-Prior CFM | Epoch 008/25] CFM Loss: 1.61925 | LR: 1.66e-04
+[Stage 2 Static-Prior CFM | Epoch 009/25] CFM Loss: 1.60363 | LR: 1.56e-04
+[Stage 2 Static-Prior CFM | Epoch 010/25] CFM Loss: 1.60407 | LR: 1.45e-04
+[Stage 2 Static-Prior CFM | Epoch 011/25] CFM Loss: 1.59373 | LR: 1.34e-04
+[Stage 2 Static-Prior CFM | Epoch 012/25] CFM Loss: 1.59411 | LR: 1.23e-04
+[Stage 2 Static-Prior CFM | Epoch 013/25] CFM Loss: 1.59752 | LR: 1.11e-04
+[Stage 2 Static-Prior CFM | Epoch 014/25] CFM Loss: 1.58841 | LR: 9.90e-05
+[Stage 2 Static-Prior CFM | Epoch 015/25] CFM Loss: 1.59437 | LR: 8.72e-05
+[Stage 2 Static-Prior CFM | Epoch 016/25] CFM Loss: 1.57737 | LR: 7.56e-05
+[Stage 2 Static-Prior CFM | Epoch 017/25] CFM Loss: 1.57984 | LR: 6.46e-05
+[Stage 2 Static-Prior CFM | Epoch 018/25] CFM Loss: 1.59022 | LR: 5.41e-05
+[Stage 2 Static-Prior CFM | Epoch 019/25] CFM Loss: 1.58193 | LR: 4.44e-05
+[Stage 2 Static-Prior CFM | Epoch 020/25] CFM Loss: 1.58098 | LR: 3.57e-05
+[Stage 2 Static-Prior CFM | Epoch 021/25] CFM Loss: 1.57564 | LR: 2.81e-05
+[Stage 2 Static-Prior CFM | Epoch 022/25] CFM Loss: 1.57814 | LR: 2.18e-05
+[Stage 2 Static-Prior CFM | Epoch 023/25] CFM Loss: 1.57345 | LR: 1.67e-05
+[Stage 2 Static-Prior CFM | Epoch 024/25] CFM Loss: 1.57772 | LR: 1.30e-05
+[Stage 2 Static-Prior CFM | Epoch 025/25] CFM Loss: 1.57487 | LR: 1.07e-05
+[Stage 2 Complete] Saved matched checkpoint to outputs/stage2_centered/stage2_matched_checkpoint.pt

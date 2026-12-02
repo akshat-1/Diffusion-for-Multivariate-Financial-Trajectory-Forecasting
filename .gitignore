@@ -1,0 +1,11 @@
+# Added by code-review-graph
+.code-review-graph/
+# >>> code-review-graph install files >>>
+# Added by `code-review-graph install --gitignore`. `uninstall` removes this block.
+/.claude/
+/.mcp.json
+/CLAUDE.md
+CLUSTER_GUIDE.md
+drain_job.cmd
+train_job_4gpu_rl.cmd
+# <<< code-review-graph install files <<<

@@ -1,0 +1,205 @@
+[
+  {
+    "model_id": "scoregen_anchor_real-edb168708139",
+    "origin_date": "2026-11-27",
+    "h_realized": 2,
+    "final": false,
+    "scores": {
+      "model": {
+        "energy_score": 0.8473143577575684,
+        "crps": 0.6639196276664734,
+        "cov_90": 0.8399999737739563,
+        "width_90": 3.2548632621765137,
+        "cov_50": 0.5199999809265137,
+        "width_50": 1.3462481498718262,
+        "pit_cov90": 0.8399999737739563,
+        "pit_mean": 0.5312778949737549,
+        "vs_total": 0.2883133292198181,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.572734375,
+        "cum_direction_acc": 0.6,
+        "n_assets_scored": 50
+      },
+      "bootstrap": {
+        "energy_score": 0.8725744485855103,
+        "crps": 0.6860441565513611,
+        "cov_90": 0.8199999928474426,
+        "width_90": 3.1711080074310303,
+        "cov_50": 0.33000001311302185,
+        "width_50": 1.004250407218933,
+        "pit_cov90": 0.8299999833106995,
+        "pit_mean": 0.5404821634292603,
+        "vs_total": 0.3274334669113159,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.602421875,
+        "cum_direction_acc": 0.48,
+        "n_assets_scored": 50
+      },
+      "ewma": {
+        "energy_score": 0.8741403818130493,
+        "crps": 0.6794931292533875,
+        "cov_90": 0.8299999833106995,
+        "width_90": 3.194471836090088,
+        "cov_50": 0.47999998927116394,
+        "width_50": 1.3302100896835327,
+        "pit_cov90": 0.8299999833106995,
+        "pit_mean": 0.5435346961021423,
+        "vs_total": 0.30088135600090027,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.602421875,
+        "cum_direction_acc": 0.52,
+        "n_assets_scored": 50
+      }
+    }
+  },
+  {
+    "model_id": "scoregen_anchor_real-edb168708139",
+    "origin_date": "2026-12-01",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  },
+  {
+    "model_id": "scoregen_mm_p4_skew-6bd11b9c4d13",
+    "origin_date": "2026-12-01",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  },
+  {
+    "model_id": "scoregen_noanchor_real-fbd0718feaf6",
+    "origin_date": "2026-11-27",
+    "h_realized": 2,
+    "final": false,
+    "scores": {
+      "model": {
+        "energy_score": 0.8591994047164917,
+        "crps": 0.6761322617530823,
+        "cov_90": 0.8399999737739563,
+        "width_90": 3.2715282440185547,
+        "cov_50": 0.5,
+        "width_50": 1.3513836860656738,
+        "pit_cov90": 0.8399999737739563,
+        "pit_mean": 0.5351300239562988,
+        "vs_total": 0.2914462089538574,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.575,
+        "cum_direction_acc": 0.6,
+        "n_assets_scored": 50
+      },
+      "bootstrap": {
+        "energy_score": 0.8725744485855103,
+        "crps": 0.6860441565513611,
+        "cov_90": 0.8199999928474426,
+        "width_90": 3.1711080074310303,
+        "cov_50": 0.33000001311302185,
+        "width_50": 1.004250407218933,
+        "pit_cov90": 0.8299999833106995,
+        "pit_mean": 0.5404821634292603,
+        "vs_total": 0.3274334669113159,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.602421875,
+        "cum_direction_acc": 0.48,
+        "n_assets_scored": 50
+      },
+      "ewma": {
+        "energy_score": 0.8741403818130493,
+        "crps": 0.6794931292533875,
+        "cov_90": 0.8299999833106995,
+        "width_90": 3.194471836090088,
+        "cov_50": 0.47999998927116394,
+        "width_50": 1.3302100896835327,
+        "pit_cov90": 0.8299999833106995,
+        "pit_mean": 0.5435346961021423,
+        "vs_total": 0.30088135600090027,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.602421875,
+        "cum_direction_acc": 0.52,
+        "n_assets_scored": 50
+      }
+    }
+  },
+  {
+    "model_id": "scoregen_noanchor_real-fbd0718feaf6",
+    "origin_date": "2026-12-01",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  },
+  {
+    "model_id": "stage2-06c13a42eb03",
+    "origin_date": "2026-11-27",
+    "h_realized": 2,
+    "final": false,
+    "scores": {
+      "model": {
+        "energy_score": 0.8825439214706421,
+        "crps": 0.7000713348388672,
+        "cov_90": 0.7799999713897705,
+        "width_90": 3.1268703937530518,
+        "cov_50": 0.4000000059604645,
+        "width_50": 1.1375802755355835,
+        "pit_cov90": 0.7900000214576721,
+        "pit_mean": 0.5311611890792847,
+        "vs_total": 0.321227490901947,
+        "cum_var05_hit_rate": 0.04,
+        "cum_pit_mean": 0.57203125,
+        "cum_direction_acc": 0.62,
+        "n_assets_scored": 50
+      },
+      "bootstrap": {
+        "energy_score": 0.8725744485855103,
+        "crps": 0.6860441565513611,
+        "cov_90": 0.8199999928474426,
+        "width_90": 3.1711080074310303,
+        "cov_50": 0.33000001311302185,
+        "width_50": 1.004250407218933,
+        "pit_cov90": 0.8299999833106995,
+        "pit_mean": 0.5404821634292603,
+        "vs_total": 0.3274334669113159,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.602421875,
+        "cum_direction_acc": 0.48,
+        "n_assets_scored": 50
+      },
+      "ewma": {
+        "energy_score": 0.8741403818130493,
+        "crps": 0.6794931292533875,
+        "cov_90": 0.8299999833106995,
+        "width_90": 3.194471836090088,
+        "cov_50": 0.47999998927116394,
+        "width_50": 1.3302100896835327,
+        "pit_cov90": 0.8299999833106995,
+        "pit_mean": 0.5435346961021423,
+        "vs_total": 0.30088135600090027,
+        "cum_var05_hit_rate": 0.0,
+        "cum_pit_mean": 0.602421875,
+        "cum_direction_acc": 0.52,
+        "n_assets_scored": 50
+      }
+    }
+  },
+  {
+    "model_id": "stage2-06c13a42eb03",
+    "origin_date": "2026-12-01",
+    "h_realized": 0,
+    "final": false,
+    "scores": {
+      "model": {},
+      "bootstrap": {},
+      "ewma": {}
+    }
+  }
+]

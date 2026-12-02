@@ -1,0 +1,41 @@
+Traceback (most recent call last):
+  File "timedeltas.pyx", line 1682, in pandas._libs.tslibs.timedeltas._Timedelta._as_creso
+  File "np_datetime.pyx", line 683, in pandas._libs.tslibs.np_datetime.convert_reso
+OverflowError: result would overflow
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/scripts/train_score_generator.py", line 309, in <module>
+    main()
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/scripts/train_score_generator.py", line 230, in main
+    panel, _ = make_panel(market, args.train_days, seed=args.train_days, dcfg=dcfg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/scripts/synthetic_scaling.py", line 55, in make_panel
+    raw = market.simulate(days, path_seed=seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs1/usrscratch/btech/na22b025/finflow/finflow_dit_project/finflow_dit/data/synthetic_oracle.py", line 81, in simulate
+    "dates": pd.bdate_range("1990-01-01", periods=num_days).strftime("%Y-%m-%d").to_numpy(),
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/pandas/core/indexes/datetimes.py", line 1112, in bdate_range
+    return date_range(
+           ^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/pandas/core/indexes/datetimes.py", line 1008, in date_range
+    dtarr = DatetimeArray._generate_range(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/pandas/core/arrays/datetimes.py", line 468, in _generate_range
+    i8values = np.array([x._value for x in xdr], dtype=np.int64)
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/pandas/core/arrays/datetimes.py", line 468, in <listcomp>
+    i8values = np.array([x._value for x in xdr], dtype=np.int64)
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lfs/usrhome/btech/na22b025/miniforge3/envs/venv_gpu/lib/python3.11/site-packages/pandas/core/arrays/datetimes.py", line 2780, in _generate_range
+    end = start + (periods - 1) * offset  # type: ignore[operator]
+          ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+  File "offsets.pyx", line 468, in pandas._libs.tslibs.offsets.BaseOffset.__radd__
+  File "offsets.pyx", line 463, in pandas._libs.tslibs.offsets.BaseOffset.__add__
+  File "offsets.pyx", line 141, in pandas._libs.tslibs.offsets.apply_wraps.wrapper
+  File "offsets.pyx", line 1840, in pandas._libs.tslibs.offsets.BusinessDay._apply
+  File "timestamps.pyx", line 446, in pandas._libs.tslibs.timestamps._Timestamp.__add__
+  File "timedeltas.pyx", line 1685, in pandas._libs.tslibs.timedeltas._Timedelta._as_creso
+pandas._libs.tslibs.np_datetime.OutOfBoundsTimedelta: Cannot cast 279997 days 00:00:00 to unit='ns' without overflow.
